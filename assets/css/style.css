@@ -492,3 +492,14 @@ blockquote.quote{margin:0;padding:22px 26px;border-left:4px solid var(--saffron)
 .float--d{text-decoration:none;color:var(--ink);top:-2%;right:2%;animation-delay:-2s;padding:8px 14px 8px 8px}
 .float--d img{width:44px;height:44px;border-radius:50%;object-fit:cover}
 @media (max-width:900px){.doc-photo{aspect-ratio:4/5}}
+
+/* ---------- Brand logo v3 (client logo, redesigned) ---------- */
+.logo{gap:11px}
+.logo svg{width:50px;height:50px;border-radius:14px;box-shadow:0 6px 16px -8px rgba(10,138,130,.6)}
+.logo b{font:800 1.72rem/.9 var(--ff-d);letter-spacing:-.02em;color:var(--ink)}
+.logo small{display:inline-block;margin-top:6px;padding:3px 9px 4px;border-radius:999px;background:var(--teal,#0a8a82);color:#fff;font-size:.66rem;font-weight:700;letter-spacing:.04em;text-transform:none}
+.ftr .logo b{color:#fff}
+.ftr .logo small{color:#fff}
+.tagline{font-style:italic;font-weight:600;color:#c9d6e2}
+.tagline b{color:#f5b53f;font-weight:700}
+@media (max-width:600px){.logo svg{width:42px;height:42px;border-radius:12px}.logo b{font-size:1.45rem}.logo small{font-size:.6rem;padding:2px 7px 3px}}

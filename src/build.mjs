@@ -38,7 +38,8 @@ const I = {
   heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg>',
   map: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/></svg>',
 };
-const LOGO = `<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#0a8a82"/><path d="M17 19.5a8 8 0 0 1 16 0c0 4.6-4 6-4 10a4.6 4.6 0 0 1-8.6 2.3" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M21.5 20a3.5 3.5 0 0 1 7 0c0 2-2 2.6-2 4.6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M37 15.5a12 12 0 0 1 0 15M40.5 12a17 17 0 0 1 0 22" fill="none" stroke="#f5b53f" stroke-width="2.4" stroke-linecap="round"/></svg>`;
+const LOGO = `<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0a8a82"/><g transform="translate(5 3) scale(.86)"><path d="M24 58 C19.5 50 15.5 41 16 31 C16.6 17.5 26.5 8.6 37.6 9 C45.6 9.4 50.2 16 49.5 23.2 L53.8 30.6 C54.4 31.6 53.8 32.8 52.6 32.9 L50.2 33.2 L50.9 36.3 L49 37.8 L50.4 40.2 C51 43.4 48.6 45.3 45.6 45.3 L41.6 45.4 C40.9 49.6 41.4 54 42.8 58 Z" fill="#fff"/><path d="M24.6 27.5 a7.4 7.4 0 0 1 14.8 0 c0 4.3 -3.8 5.5 -3.8 9.1 a4.1 4.1 0 0 1 -7.6 2.1" fill="none" stroke="#0a8a82" stroke-width="3" stroke-linecap="round"/><path d="M28.7 27.8 a3.3 3.3 0 0 1 6.6 0 c0 2 -2 2.6 -2 4.4" fill="none" stroke="#0a8a82" stroke-width="2.6" stroke-linecap="round"/><path d="M56.5 31 L60.5 28.4 M57.5 37 L62.5 37 M56.5 43 L60.5 45.6" stroke="#f5b53f" stroke-width="3.4" stroke-linecap="round"/></g><path d="M7 51 C17 60 33 62 47 55" fill="none" stroke="#f5b53f" stroke-width="3.6" stroke-linecap="round"/></svg>
+`;
 const FAVICON = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">${LOGO.replace(/<svg[^>]*>|<\/svg>/g, '')}</svg>`;
 
 // ---------------- Schema ----------------
@@ -50,7 +51,7 @@ const clinicSchema = () => ({
   name: site.name,
   alternateName: ['Apna Speech and Hearing Clinic Narnaul', 'Hearing Aid Clinic Narnaul'],
   url: `${site.domain}/`,
-  logo: `${site.domain}/assets/img/logo.svg`,
+  logo: `${site.domain}/assets/img/logo-full.png`,
   image: [`${site.domain}/assets/img/pankaj-choudhary.jpg`, `${site.domain}/assets/img/og-image.png`],
   description: 'Audiologist-led hearing aid clinic in Narnaul offering hearing tests, digital hearing aids, speech therapy, tinnitus management and hearing aid repair for patients within 100 km.',
   telephone: site.phoneIntl,
@@ -88,7 +89,7 @@ const header = (cur) => `
   <a href="${tel}" aria-label="Call ${esc(site.phoneDisplay)}">${esc(site.phoneDisplay)}</a>
 </div></div>
 <header class="hdr"><div class="wrap">
-  <a class="logo" href="{R}" aria-label="${esc(site.name)} — Home">${LOGO}<span><b>Apna Speech<br>&amp; Hearing</b><small>Hearing Aid Clinic · Narnaul</small></span></a>
+  <a class="logo" href="{R}" aria-label="${esc(site.name)} — Home">${LOGO}<span><b>Apna</b><small>Speech &amp; Hearing Clinic</small></span></a>
   <nav class="nav" aria-label="Main">
     <a href="{R}hearing-test/"${cur === 'hearing-test' ? ' aria-current="page"' : ''}>Hearing Test</a>
     <a href="{R}hearing-aids/"${cur === 'hearing-aids' ? ' aria-current="page"' : ''}>Hearing Aids</a>
@@ -108,9 +109,9 @@ const footer = () => `
 <footer class="ftr"><div class="wrap">
   <div class="ftr-grid">
     <div>
-      <a class="logo" href="{R}">${LOGO}<span><b>Apna Speech<br>&amp; Hearing</b><small>Hearing Aid Clinic · Narnaul</small></span></a>
+      <a class="logo" href="{R}">${LOGO}<span><b>Apna</b><small>Speech &amp; Hearing Clinic</small></span></a>
       <p>Audiologist-led hearing care by <strong style="color:#fff">${esc(site.owner)}</strong>. Hearing tests, hearing aids, speech therapy and tinnitus care for Narnaul and towns within 100 km.</p>
-      <p class="hi" style="color:#f5b53f">सुनिए साफ़, जिए खुलकर।</p>
+      <p class="tagline">Aapki Sunai, Aapki Awaaz, <b>Hamari Zimmedari.</b></p>
     </div>
     <div><h3>Services</h3><ul>${services.map(s => `<li><a href="{R}${s.slug}/">${esc(s.short)}</a></li>`).join('')}</ul></div>
     <div><h3>Clinic</h3><ul>
