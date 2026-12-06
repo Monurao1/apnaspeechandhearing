@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { site, center, cities, services, faqsHome } from './data.mjs';
 import { loadContent, rich, sectionsHtml, tocHtml, routeCard, serviceArt } from './pages-inner.mjs';
+import { stylesExplorer } from './styles-explorer.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -165,7 +166,7 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">\n` : ''}<link re
 <link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${R}assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
 <link rel="stylesheet" href="${R}assets/css/style.css?v=${VER}">
 <script type="application/ld+json">${JSON.stringify(graph)}</script>
 <!-- Google Analytics 4: paste your gtag.js snippet here (call/WhatsApp/form clicks are already tracked as events) -->
@@ -381,9 +382,9 @@ const homeBody = `
     <div class="freqs">${[250, 500, 1000, 2000, 4000, 8000].map(f => `<div class="freq"><b>${f >= 1000 ? f / 1000 + 'k' : f}</b>Hz</div>`).join('')}</div>
     <div class="tone-ctl">
       <button class="btn btn--cta" id="toneStart" type="button">▶ Start test</button>
-      <button class="btn btn--light" id="toneYes" type="button" disabled>✓ I heard it</button>
-      <button class="btn btn--ghost" id="toneNo" type="button" disabled style="--fg:#fff;border-color:rgba(255,255,255,.4)">✕ Not heard</button>
-      <button class="btn btn--ghost" type="button" data-replay style="--fg:#cfe0ec;border-color:transparent">↻ Replay</button>
+      <button class="btn btn--light" id="toneYes" type="button" disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>I heard it</button>
+      <button class="btn btn--ghost" id="toneNo" type="button" disabled style="--fg:#fff;border-color:rgba(255,255,255,.4)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Not heard</button>
+      <button class="btn btn--ghost" type="button" data-replay style="--fg:#cfe0ec;border-color:transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v5h5"/></svg>Replay</button>
     </div>
     <p class="tone-status" id="toneStatus" aria-live="polite">Press <b>Start test</b> when you are ready.</p>
     <div id="toneCta" hidden class="btn-row"><a class="btn btn--cta" href="{R}contact/#book">${I.cal}Book clinical hearing test</a><a class="btn btn--wa" href="${wa('Hello, I took the online hearing check on your website. I want a full hearing test.')}" target="_blank" rel="noopener">${I.wa}WhatsApp us</a></div>
@@ -408,11 +409,9 @@ const homeBody = `
 
 <section class="sec" id="hearing-aids"><div class="wrap">
   <div class="sec-head rv"><span class="eyebrow">Hearing aid technology</span><h2>The right hearing aid is the one <em class="mark">made for your ears</em></h2><p class="lead">We fit every major style — from powerful behind-the-ear models to practically invisible in-canal devices — and program each one to your audiogram.</p></div>
+  ${stylesExplorer(esc)}
   <div class="types">
     ${[
-      ['BTE — Behind the Ear', 'Strong, durable and easy to handle. Ideal for severe loss and elderly users.', '<path d="M30 8c10 0 16 8 16 17v12c0 5-4 9-9 9h-3"/><rect x="14" y="10" width="16" height="30" rx="8"/><path d="M34 46v4a6 6 0 0 0 6 6"/>'],
-      ['RIC — Receiver in Canal', 'Small, discreet and natural sounding. Today\'s most popular style.', '<rect x="10" y="10" width="14" height="26" rx="7"/><path d="M17 36c0 10 6 14 14 14h6"/><circle cx="44" cy="50" r="6"/>'],
-      ['CIC / IIC — Invisible', 'Custom-made to sit deep inside the canal. Nobody will notice it.', '<path d="M20 34c0-10 8-18 18-18s14 6 14 14-6 12-12 14l-8 4c-6 2-12-2-12-8z"/><circle cx="38" cy="30" r="4"/>'],
       ['Rechargeable', 'No tiny batteries. Charge overnight, hear all day.', '<rect x="12" y="22" width="36" height="22" rx="5"/><path d="M48 30h4v6h-4M30 26l-6 8h8l-6 8"/>'],
       ['Bluetooth', 'Stream phone calls, TV and bhajans directly into your hearing aids.', '<path d="M22 20l20 20-10 10V10l10 10-20 20"/>'],
       ['AI & Noise Reduction', 'Clearer speech in crowded markets, weddings and family gatherings.', '<path d="M8 32h6l4-10 6 20 6-28 6 28 6-20 4 10h6"/>'],
@@ -430,7 +429,7 @@ const homeBody = `
     ['Try', 'Experience suitable hearing aids before deciding — no pressure.'],
     ['Thrive', 'Fitting, fine-tuning and follow-up support for years to come.'],
   ].map(([h, p], i) => `<div class="step rv"><div class="n">${i + 1}</div><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
-  <div style="text-align:center;margin-top:44px" class="rv">${ctaRow(false, 'Start with Step 1')}</div>
+  <div class="rv center-row">${ctaRow(false, 'Start with Step 1')}</div>
 </div></section>
 
 <section class="sec" id="audiologist"><div class="wrap doc">
@@ -527,6 +526,7 @@ for (const s of services) {
   <article class="prose">
     ${(c.intro || []).map(p => `<p class="lead-p">${rich(esc, p, links)}</p>`).join('')}
     ${sectionsHtml(esc, c.sections, links)}
+    ${s.slug === 'hearing-aids' ? stylesExplorer(esc, { title: 'Hearing aid styles compared: where each one sits' }) : ''}
     <div class="inline-cta"><div><b>Have a question about ${esc((c.short || s.short).toLowerCase())}?</b><span>Ask the audiologist on WhatsApp — reply in Hindi or English.</span></div><a class="btn btn--wa" href="${wa(`Hello, I have a question about ${s.name}.`)}" target="_blank" rel="noopener">${I.wa}Ask now</a></div>
   </article>
   <aside class="aside">${tocHtml(esc, c.sections, [['FAQs', 'faq']])}${asideCard()}</aside>

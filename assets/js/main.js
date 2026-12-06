@@ -154,7 +154,7 @@
       var done = function (ok) {
         if (window.gtag) window.gtag('event', 'generate_lead', { method: ok ? 'form' : 'whatsapp_fallback' });
         if (!ok) { window.open(waUrl, '_blank', 'noopener'); }
-        f.innerHTML = '<div class="form-ok"><h3>' + (ok ? '✓ Almost done!' : 'Opening WhatsApp…') + '</h3><p>' +
+        f.innerHTML = '<div class="form-ok"><h3>' + (ok ? 'Almost done!' : 'Opening WhatsApp…') + '</h3><p>' +
           (ok ? 'Your details are saved. Tap below and press Send in WhatsApp so the clinic sees your request right away.' : 'Press Send in WhatsApp to confirm your booking.') +
           '</p><a class="btn btn--wa" target="_blank" rel="noopener" href="' + waUrl + '">Confirm on WhatsApp</a></div>';
       };
@@ -177,7 +177,7 @@
   var map = d.querySelector('.map[data-src]');
   if (map) {
     var load = function () { if (map.dataset.done) return; map.dataset.done = 1;
-      map.innerHTML = '<iframe title="Map to Apna Speech & Hearing Clinic, Narnaul" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + map.dataset.src + '"></iframe>'; };
+      map.innerHTML = '<iframe onload="this.parentNode.classList.add(\'map--ready\')" title="Map to Apna Speech & Hearing Clinic, Narnaul" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + map.dataset.src + '"></iframe>'; };
     if ('IntersectionObserver' in window) {
       var mo = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { load(); mo.disconnect(); } }, { rootMargin: '300px' });
       mo.observe(map);
@@ -185,4 +185,28 @@
   }
 
   var y = d.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
+})();
+
+/* Hearing aid style explorer tabs */
+(function () {
+  document.querySelectorAll('[data-se]').forEach(function (se) {
+    var art = se.querySelector('.se-art'), tabs = se.querySelectorAll('[role=tab]');
+    function pick(t, focus) {
+      tabs.forEach(function (b) {
+        var on = b === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
+        var p = document.getElementById(b.getAttribute('aria-controls'));
+        if (on) p.removeAttribute('data-off'); else p.setAttribute('data-off', '');
+      });
+      art.setAttribute('data-show', t.dataset.style); if (focus) t.focus();
+      if (window.gtag) gtag('event', 'hearing_aid_style', { style: t.dataset.style });
+    }
+    tabs.forEach(function (b, i) {
+      b.tabIndex = i ? -1 : 0;
+      b.addEventListener('click', function () { pick(b); });
+      b.addEventListener('keydown', function (e) {
+        var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (k) { e.preventDefault(); pick(tabs[(i + k + tabs.length) % tabs.length], true); }
+      });
+    });
+  });
 })();

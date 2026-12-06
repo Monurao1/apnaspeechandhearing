@@ -4,11 +4,11 @@ Pages: 35 · 100/100: 35 · Average: 100.0
 
 | Page | Kind | Score | Words | Unique | Answer | FAQs | Links | Failing |
 |---|---|---|---|---|---|---|---|---|
-| / | home | **100** | 1401/800 | 0% | 35 words | 7/5 | 33/8 | — |
+| / | home | **100** | 1687/800 | 0% | 35 words | 7/5 | 33/8 | — |
 | /hearing-test/ | service | **100** | 1656/1000 | 4% vs tinnitus-treatment | 55 words | 7/5 | 4/3 | — |
-| /hearing-aids/ | service | **100** | 1716/1000 | 4% vs hearing-aid-repair | 52 words | 9/5 | 4/3 | — |
+| /hearing-aids/ | service | **100** | 2052/1000 | 4% vs hearing-aid-repair | 52 words | 9/5 | 4/3 | — |
 | /speech-therapy/ | service | **100** | 1548/1000 | 4% vs child-hearing-test | 54 words | 7/5 | 4/3 | — |
-| /tinnitus-treatment/ | service | **100** | 1466/1000 | 4% vs hearing-aids | 55 words | 7/5 | 4/3 | — |
+| /tinnitus-treatment/ | service | **100** | 1466/1000 | 4% vs hearing-test | 55 words | 7/5 | 4/3 | — |
 | /child-hearing-test/ | service | **100** | 1540/1000 | 4% vs speech-therapy | 55 words | 7/5 | 4/3 | — |
 | /hearing-aid-repair/ | service | **100** | 1543/1000 | 4% vs hearing-aids | 54 words | 8/5 | 4/3 | — |
 | /hearing-aid-clinic-mahendragarh/ | city | **100** | 1147/700 | 6% vs hearing-aid-clinic-singhana | 55 words | 5/5 | 6/3 | — |
