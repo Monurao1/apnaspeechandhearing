@@ -1,0 +1,71 @@
+{
+  "slug": "bawal",
+  "title": "Hearing Aid Help for Bawal Workers | Narnaul Audiologist",
+  "description": "Bawal to our Narnaul clinic is about 65 km (85 min). Factory noise worries? Get an audiometry test and a hearing aid trial in one visit. Call 91459 07500.",
+  "h1": "Hearing Care for Bawal and IMT Bawal Workers, at Our Narnaul Clinic",
+  "answer": "If you live or work in Bawal, the nearest place we can offer is Apna Speech & Hearing Clinic in Keshav Nagar, Singhana Road, Narnaul, about 65 km or 85 minutes by road. Audiologist Pankaj Choudhary checks your hearing in person and, if a device suits you, arranges a trial fitting before you buy.",
+  "hindiLine": "बावल में फैक्ट्री के शोर से कान में सीटी या कम सुनाई दे रहा है? नारनौल में कान की जाँच करवाएँ और कान की मशीन का ट्रायल लें।",
+  "intro": [
+    "Bawal has grown far beyond its old market town identity. The industrial model township built here by HSIIDC in 1995 now employs people from the surrounding villages and well beyond, many of them working rotating shifts beside presses, compressors and assembly lines. Loud machinery for long stretches is one of the most common causes of hearing damage in working adults, and it creeps up quietly.",
+    "This page is written mainly for those workers and for their families at home. Our clinic is in Narnaul, not in Bawal, but the drive is manageable on a weekly off. Pankaj Choudhary, our audiologist, can measure exactly where your hearing stands today, so you have a clear record to compare against later and a plan if a hearing aid is needed."
+  ],
+  "sections": [
+    {
+      "h2": "How Factory Noise Harms the Inner Ear",
+      "paras": [
+        "Inside the cochlea are tiny hair cells that turn sound into nerve signals. Sound levels of roughly 85 dB or more, heard for most of a working shift, gradually wear these cells out, and once they are lost they do not grow back. That is why noise-induced hearing loss is permanent, even though it builds up slowly.",
+        "The damage usually shows first at higher pitches, around 4000 Hz on an audiogram. In everyday life that means voices sound muffled, consonants like s, f and th get lost, and conversations in a canteen or crowded bus become tiring to follow."
+      ]
+    },
+    {
+      "h2": "Signs to Watch After Your Shift",
+      "paras": [
+        "Pay attention if any of these happen regularly:"
+      ],
+      "bullets": [
+        "A ringing, hissing or whistling sound in the ears once you leave the plant",
+        "Ears that feel full or blocked for a while after work",
+        "Family members saying the TV or phone is too loud",
+        "Asking co-workers to repeat themselves, especially near machines",
+        "Hearing speech but not quite understanding the words"
+      ]
+    },
+    {
+      "h2": "Simple Ways to Protect Your Hearing at Work",
+      "paras": [
+        "This is general guidance, not a clinic service. Wear the earplugs or earmuffs your company provides for the whole time you are in a noisy area; taking them off for even short periods lets a lot of sound through. Foam earplugs work only when rolled thin and pushed well into the canal so they expand inside. Keep earmuffs clean and replace cracked cushions.",
+        "Off the job, give your ears quiet time, keep earphone volume moderate, and avoid using cotton buds deep in the ear. A baseline hearing test now makes it much easier to notice any change later."
+      ]
+    },
+    {
+      "h2": "Fitting a Narnaul Visit Around Your Roster",
+      "paras": [
+        "Many people from the Bawal side come through Rewari and then follow NH 11, the Rewari–Narnaul highway, via Ateli. Bawal railway station is on the North Western Railway line and Rewari is about 15 km away, where trains towards Narnaul stop. Choose a weekly off or a rest day, since a test is more accurate when your ears have had a night away from machine noise.",
+        "Message us on WhatsApp with your shift pattern, and we will suggest a slot that suits it."
+      ]
+    },
+    {
+      "h2": "When a Hearing Aid Becomes the Right Step",
+      "paras": [
+        "If the test does show loss that affects daily life, we go through device styles: discreet RIC or CIC models for younger workers, sturdier BTE units for older parents back home, and rechargeable or Bluetooth options for those who live on the phone. You wear the chosen device on trial first. Follow-up tuning, servicing of any major brand, and tinnitus counselling are all handled at the same clinic."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 65,
+    "minutes": 85,
+    "byRoad": "Head to Rewari, then take NH 11 (the Rewari–Narnaul highway) through Ateli into Narnaul.",
+    "byBus": "Reach Rewari bus stand first; Haryana Roadways buses run from Rewari to Narnaul.",
+    "byTrain": "Bawal station is on the North Western Railway line through Rewari; change at Rewari Junction for a train that stops at Narnaul. Check timings before leaving.",
+    "tip": "Book on your day off rather than straight after a night shift, so the test reflects your real hearing and not short-term noise fatigue."
+  },
+  "localAreas": ["Banipur", "Jalalpur", "Suthana", "Chirhara", "Kasoli", "Bakhapur", "Lodhana", "Garhi", "Pithanwas"],
+  "faqs": [
+    ["I work in a loud unit at IMT Bawal but hear fine. Is a test worthwhile?", "Yes. Noise damage begins at higher pitches that you may not notice in conversation. A baseline audiogram today gives you a record to compare against later, so any decline can be spotted early and you can tighten your ear protection before it affects speech."],
+    ["Should I come straight from my night shift?", "It is better not to. Loud noise can cause a temporary dip in hearing that lasts for some hours. Come after a proper rest, ideally on your weekly off, so the result shows your true, stable hearing level."],
+    ["Will earplugs reverse the hearing loss I already have?", "No. Hearing lost to noise does not come back, and no product can promise that. Protection stops further damage, while a well-fitted hearing aid can make speech clearer for the loss that is already there."],
+    ["My ears keep ringing after work. Can the clinic help?", "Ringing, or tinnitus, is common in noisy jobs. We test your hearing, explain what the ringing may be linked to, and offer tinnitus management and counselling. If it began suddenly or comes with pain or discharge, we will refer you to an ENT doctor first."],
+    ["Can my parents in a village near Bawal be seen on the same trip?", "Yes. Call ahead with the number of people coming, and we will schedule the tests one after another. Elderly family members can try a hearing aid that day while you are there to help them decide."]
+  ],
+  "related": ["rewari", "dharuhera", "neemrana"]
+}

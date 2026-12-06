@@ -1,0 +1,70 @@
+{
+  "slug": "bhiwani",
+  "title": "Hearing Aid & Hearing Test Trip from Bhiwani to Narnaul",
+  "description": "Bhiwani to Narnaul is about 100 km. Book ahead to get a hearing test, aid trial and WhatsApp follow-up planned around one trip. 91459 07500.",
+  "h1": "Hearing Care for Bhiwani Families, Planned Around One Trip to Narnaul",
+  "answer": "For Bhiwani residents, Apna Speech & Hearing Clinic is about 100 km away in Narnaul, on Singhana Road in Keshav Nagar. Expect around 135 minutes by road through Charkhi Dadri and Mahendragarh. Audiologist Pankaj Choudhary can line up testing, counselling and a trial in one visit when you phone 91459 07500 beforehand.",
+  "hindiLine": "भिवानी से सुनने की मशीन या कान की जाँच के लिए नारनौल आने से पहले फ़ोन पर समय तय कर लें।",
+  "intro": [
+    "Bhiwani is a busy district town with a railway junction, a textile institute, Chaudhary Bansi Lal University and the boxing club that earned the city its nickname 'Little Cuba'. With so much close at hand, travelling more than two hours for a hearing appointment needs a good reason. If you do decide to make the journey, the aim is a calm, unhurried session with one audiologist from start to finish.",
+    "This page is honest about the distance. It shows how to reach Narnaul from Bhiwani, how the clinic fits the full process into a single day, and how support continues by phone and WhatsApp so the long drive is not repeated every few weeks. Villages around the city, from Devsar and Dinod to Bamla, can plan the same way."
+  ],
+  "sections": [
+    {
+      "h2": "Is a 100 km trip worth it?",
+      "paras": [
+        "That depends on what you need. For a simple wax problem or an ear infection, a local ENT doctor in Bhiwani is the right place to begin. Narnaul makes more sense when you want a complete hearing evaluation, a careful comparison of hearing aid styles and brands, and a trial before committing. Decide after a phone conversation; if travelling is unnecessary, you will be told plainly."
+      ]
+    },
+    {
+      "h2": "Sport, study and sound: concerns common in Bhiwani",
+      "paras": [
+        "Boxing and other contact sports can bring a hard blow to the ear. A burst eardrum or blood behind it is a matter for an ENT doctor, not a hearing aid case. Once it heals, tympanometry and audiometry show whether the middle ear is working normally again.",
+        "Students and young workers who wear earphones for hours, or work near looms and machines, may notice muffled hearing or ringing after a long day. A baseline hearing test helps track this before it turns permanent."
+      ]
+    },
+    {
+      "h2": "How the long-distance appointment is arranged",
+      "paras": [
+        "Every step is lined up in sequence so nothing is left for a second journey."
+      ],
+      "bullets": [
+        "Phone call: describe the problem and agree an arrival window",
+        "Arrival: case history and ear examination",
+        "Testing: PTA, speech audiometry and impedance",
+        "Explanation: the audiogram walked through in Hindi or English",
+        "Trial: listen through the suggested aid using family voices",
+        "Plan: fitting, plus how to reach the clinic on WhatsApp later"
+      ]
+    },
+    {
+      "h2": "Hearing aid styles for city routines",
+      "paras": [
+        "In Bhiwani's traffic and crowded markets, background noise is the usual complaint. Devices with directional microphones and noise programs help. RIC models suit many mild to moderate losses, BTE models handle more severe loss, and custom ITE, ITC, CIC or IIC shells sit inside the ear for people who want discretion. Rechargeable and Bluetooth versions avoid tiny batteries and stream calls directly. Brands such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron are offered, as stock allows."
+      ]
+    },
+    {
+      "h2": "Support once you are back home",
+      "paras": [
+        "WhatsApp 91459 07500 with a short video of what is wrong. Many issues, such as a blocked wax guard or a pairing glitch, can be talked through from Narnaul. Servicing for all major brands is available whenever you next pass through."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 100,
+    "minutes": 135,
+    "byRoad": "Bhiwani, Charkhi Dadri, Mahendragarh and Narnaul all lie along the NH-148B corridor, so the drive runs south through Dadri and Mahendragarh.",
+    "byBus": "Haryana Roadways buses leave from the Bhiwani bus stand; depending on timing you may need to change at Charkhi Dadri or Mahendragarh. Confirm at the enquiry counter.",
+    "byTrain": "Bhiwani Junction has trains to Rewari, where you can change to the Rewari–Narnaul line. It is slower than road but avoids driving.",
+    "tip": "Start early and keep the afternoon open; a rushed hearing aid trial gives poor results."
+  },
+  "localAreas": ["Devsar", "Dinod", "Bamla", "Kharak Kalan", "Haluwas", "Umrawat", "Dhareru", "Tosham"],
+  "faqs": [
+    ["Should I see an ENT in Bhiwani before coming to Narnaul?", "If there is pain, discharge, bleeding, a sudden drop in hearing or dizziness, yes, because those are medical problems. For slow, painless hearing difficulty you can come straight for an audiology test; you will still be referred if something medical shows up."],
+    ["How long will we spend at the clinic after the drive from Bhiwani?", "Plan for a few hours. Testing, the explanation, counselling and a hearing aid trial happen one after another. Call ahead so the slot is kept clear for a family arriving from 100 km away."],
+    ["Can a young boxer get a hearing check after an ear injury?", "Yes, once an ENT doctor has treated any eardrum damage. Tympanometry shows whether the middle ear moves normally, and audiometry confirms whether hearing has come back. This is useful before returning to full training."],
+    ["What if the new hearing aid needs a change after we return to Bhiwani?", "Message on WhatsApp describing what you notice, for example voices sounding tinny or a whistling sound. Simple fixes are guided remotely. If reprogramming is needed, a return visit is planned together."],
+    ["Do you help Bhiwani children with speech delay?", "A child hearing test comes first, because speech delay is sometimes caused by hearing loss. If hearing is fine, or once it is managed, speech therapy guidance is given along with home practice ideas for parents between sessions."]
+  ],
+  "related": ["charkhi-dadri", "loharu", "kosli"]
+}

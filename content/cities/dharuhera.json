@@ -1,0 +1,64 @@
+{
+  "slug": "dharuhera",
+  "title": "Hearing Aid Clinic near Dharuhera | Narnaul Hearing Test",
+  "description": "Dharuhera residents: our Narnaul hearing clinic is about 75 km (95 min) away. Audiometry, hearing aid trial and fine-tuning. Call 91459 07500.",
+  "h1": "Hearing Tests and Hearing Aid Fitting for Dharuhera Residents, Done in Narnaul",
+  "answer": "For a hearing test or hearing aid near Dharuhera, Apna Speech & Hearing Clinic in Narnaul is roughly 75 km away, around 95 minutes by car through Rewari and NH 11. The clinic is opposite Krishna Dental Hospital, Gali No. 5, Keshav Nagar, Singhana Road, where audiologist Pankaj Choudhary tests every patient himself.",
+  "hindiLine": "धारूहेड़ा से नारनौल आइए: कान की जाँच, सुनने की मशीन का ट्रायल और बाद में मशीन की सेटिंग, सब एक ही जगह।",
+  "intro": [
+    "Dharuhera lies right on NH 48, with its industrial estate stretched along both sides of the highway. Hero MotoCorp's two-wheeler plant is the name most people know, and it shares the estate with several other large manufacturing plants. Add constant truck traffic on the national highway, and a lot of people here spend their day surrounded by sound. Over time, that background roar can take a toll that nobody notices until conversations start slipping away.",
+    "Our clinic is in Narnaul, so we will not pretend to be next door. What we can offer is a careful, one-to-one appointment with audiologist Pankaj Choudhary, a hearing aid you can try before deciding, and follow-up support by WhatsApp so that later questions do not always mean another long drive."
+  ],
+  "sections": [
+    {
+      "h2": "Machines, Highway Traffic and Your Hearing",
+      "paras": [
+        "On an assembly line or near a stamping press, noise is not a one-off bang but a steady load that lasts the entire shift. The inner ear copes with short bursts, yet prolonged exposure above about 85 dB slowly destroys the delicate sensory cells it relies on. The result, called noise-induced hearing loss, is gradual, painless and permanent.",
+        "A few habits reduce the risk. Put on hearing protection before entering the noisy zone, not after your ears already hurt. Check that earmuffs seal fully around the ear, without spectacle arms or a cap pushing them out of place. Step away to a quieter spot during breaks. And for anyone driving long hours on the highway with windows open, closing them and keeping the music down helps too."
+      ]
+    },
+    {
+      "h2": "A Two-Minute Self-Check Before You Book",
+      "paras": [
+        "Answer these honestly. Two or more yes answers are a good reason for a proper audiometry test:"
+      ],
+      "bullets": [
+        "Do you hear voices but miss the words, especially from women and children?",
+        "Is the phone easier on one ear than the other?",
+        "Do people at home complain about the TV volume?",
+        "Is there a ring or hum in your ears when the room is silent?",
+        "Do group chats at dhabas or weddings leave you tired and lost?"
+      ]
+    },
+    {
+      "h2": "Driving Down from Dharuhera",
+      "paras": [
+        "The simplest road plan is NH 48 to Rewari, about 19 km, then onto NH 11, the Rewari–Narnaul highway, which passes Ateli on its way into Narnaul. Without a car, get to Rewari and take a Haryana Roadways bus or a train that halts at Narnaul. Set out early so that the elderly members of the family are not tired before the test begins."
+      ]
+    },
+    {
+      "h2": "Care for the Whole Household, Not Only Workers",
+      "paras": [
+        "If ageing parents share your home in Dharuhera, their needs are different from a young worker's. For seniors, we look at practical BTE or RIC hearing aids, rechargeable ones that skip battery changes, and Bluetooth models for video calls. Devices come from leading international brands such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, with availability depending on the model, and price ranges to suit different pockets.",
+        "If a child in the family is not responding to sounds or is late to talk, a paediatric hearing test and speech therapy are also available. For tinnitus, repairs of any major brand, or retuning an older aid, the same clinic handles that work."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 75,
+    "minutes": 95,
+    "byRoad": "Drive about 19 km along NH 48 to Rewari, then follow NH 11 (Rewari–Narnaul highway) via Ateli to Narnaul.",
+    "byBus": "Travel to Rewari first, then catch a Haryana Roadways bus heading to Narnaul.",
+    "byTrain": "Go to Rewari Junction and board a train on the Phulera line that stops at Narnaul. Confirm the schedule before travelling.",
+    "tip": "WhatsApp 91459 07500 with the patient's age and main complaint; we can then keep the trial devices ready and plan the full session in one go."
+  },
+  "localAreas": ["Kapriwas", "Malpura", "Joniawas", "Garhi Alwalpur", "Masani", "Sidhrawali", "Rathiwas"],
+  "faqs": [
+    ["Does the Dharuhera industrial estate noise mean I will definitely lose hearing?", "Not necessarily. Risk depends on how loud your work area is, how long you are exposed, and whether you wear protection properly. A hearing test shows where you stand now; repeating it later tells you whether your ear protection is doing its job."],
+    ["Is it worth travelling 75 km from Dharuhera for a hearing test?", "If you want an audiologist to test you personally and explain the results calmly, many people find the drive acceptable. We plan the visit so that testing, counselling and a hearing aid trial fit into a single appointment, provided you call before setting out."],
+    ["Which hearing aid suits someone who rides a motorbike daily?", "Behind-the-ear or receiver-in-canal styles usually sit securely under a helmet, though wind noise can be a factor. The audiologist can set a programme that reduces wind and road noise, and you can test the fit with your own helmet during the trial."],
+    ["Can my hearing aid be adjusted without driving back each time?", "Many small doubts can be sorted over WhatsApp, such as cleaning, charging or which programme to use. Fine-tuning that needs the computer is done at the clinic, so we try to cover several adjustments in each visit you make."],
+    ["Do you see patients who are not industrial workers?", "Of course. Shopkeepers, drivers, homemakers, students and grandparents all come to us. Noise is only one cause of hearing loss; age, ear infections, medicines and family history play a part too."]
+  ],
+  "related": ["rewari", "bawal", "neemrana"]
+}

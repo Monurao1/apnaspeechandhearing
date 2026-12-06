@@ -1,0 +1,64 @@
+{
+  "slug": "kosli",
+  "title": "Hearing Aid Support for Kosli Ex-Servicemen & Families",
+  "description": "Kosli families and veterans: our Narnaul clinic is about 70 km (90 min) via Kanina. Hearing test, aid trial and WhatsApp follow-up. 91459 07500.",
+  "h1": "Hearing Test and Hearing Aids for Kosli, Near Narnaul",
+  "answer": "Kosli families can visit Apna Speech & Hearing Clinic, Singhana Road, Canal Colony, Narnaul, about 70 km away. The drive via Kanina and Mahendragarh takes around 90 minutes. Audiologist Pankaj Choudhary performs the hearing test himself and, with a call in advance, plans testing, counselling and a hearing aid trial into a single visit.",
+  "hindiLine": "कोसली के फ़ौजी परिवारों के लिए कान की जाँच और सुनने की मशीन, नारनौल में।",
+  "intro": [
+    "Kosli, in the Ahirwal belt of Rewari district, is known for sending soldiers to the Army, police and other forces. Local history records 247 men from the town who served in the First World War, and the wider Ahirwal region is linked with the 1962 battle of Rezang La. That tradition is a source of pride. It also means many homes have someone whose ears have absorbed a great deal of firing practice, artillery and engine noise.",
+    "This page speaks to serving soldiers on leave, veterans, and the families who look after them. It covers how noise harms hearing, what to expect at the Narnaul clinic, and how to plan the 70 km journey so it fits into one day. Villages such as Bhakli, Surehli and Gugodh can follow the same plan, adding their local travel time."
+  ],
+  "sections": [
+    {
+      "h2": "How firing and engine noise affect the ears",
+      "paras": [
+        "Gunfire is impulse noise: very short, very loud and able to injure the inner ear in a single burst. Repeated exposure produces a typical audiogram pattern, a notch in the high frequencies. The person often says, 'Main sunta hoon, par samajh nahi aata.' Ringing in the ears frequently comes with it.",
+        "This damage is permanent, so the goal is to make the remaining hearing work better and to shield it from further harm."
+      ]
+    },
+    {
+      "h2": "Retired from service, now struggling at home",
+      "paras": [
+        "Veterans often notice the problem at home first: trouble hearing grandchildren, missing parts of conversation at weddings, or needing the TV loud. Spouses usually raise the alarm before the veteran does. Coming together for the appointment helps, because familiar voices can be used during the hearing aid trial."
+      ]
+    },
+    {
+      "h2": "What the Narnaul appointment includes",
+      "paras": [
+        "Results are explained in Hindi or English, and medical issues such as discharge or sudden loss are referred to an ENT doctor."
+      ],
+      "bullets": [
+        "Case history, including service and noise exposure",
+        "Pure tone audiometry for each ear",
+        "Speech audiometry for word understanding",
+        "Tympanometry to check the eardrum and middle ear",
+        "Tinnitus assessment if ringing is present",
+        "Trial of a suitable hearing aid before purchase"
+      ]
+    },
+    {
+      "h2": "Ear protection for those still serving",
+      "paras": [
+        "If you are still in uniform, a baseline test while on leave gives a record to compare against later. Use issued ear protection on the range every single time, and keep earphone volume moderate off duty. Ask the audiologist which kind of earplug or earmuff suits your work."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 70,
+    "minutes": 90,
+    "byRoad": "From Kosli, the state highway runs to Kanina; from there continue to Mahendragarh and on to Narnaul.",
+    "byBus": "Haryana Roadways serves Kanina, whose bus stand falls under the Narnaul depot, so changing at Kanina is one option. Ask locally for current connections.",
+    "byTrain": "Kosli station (KSI) is on the Rewari–Bhiwani line, about 30 km from Rewari. Change at Rewari for trains on the Rewari–Narnaul route.",
+    "tip": "Bring any old audiograms from service medical checks; they show how hearing has changed."
+  },
+  "localAreas": ["Bhakli", "Surehli", "Sadat Nagar", "Musepur", "Gugodh", "Karoli", "Bawwa", "Tumna", "Usmanpur", "Babroli"],
+  "faqs": [
+    ["Can hearing damage from army service be reversed?", "No. Noise-induced loss affects the hair cells of the inner ear, and they do not grow back. What helps is a correctly programmed hearing aid, good listening habits and protecting the ear from more noise. Tinnitus can also be made far less bothersome with proper management."],
+    ["Which hearing aid suits a veteran with high-frequency loss?", "Often an open-fit RIC or a BTE with a slim tube, because they boost high pitches while leaving the ear canal open and natural. The final choice depends on the audiogram, finger dexterity and budget, which is why a trial comes before buying."],
+    ["Can a soldier home on short leave in Kosli get tested quickly?", "Call 91459 07500 with your leave dates. The test, explanation and, if needed, a trial can be fitted into one visit. Follow-up questions can then go over WhatsApp after you rejoin your unit."],
+    ["Our grandmother in Bhakli hears very little. Can she come with us?", "Yes. Older relatives often have age-related loss, which can look like noise damage but follows a different pattern. Testing both on one trip saves a second journey from Kosli. Tell the clinic in advance that two people need appointments so enough time is kept."],
+    ["Who should we see first if there is pus or pain in the ear?", "An ENT doctor. Infection, pain, bleeding or sudden hearing loss need medical treatment. Once the ear has settled, a hearing test in Narnaul shows whether any lasting loss remains and whether a hearing aid would actually help."]
+  ],
+  "related": ["kanina", "rewari", "jhajjar"]
+}

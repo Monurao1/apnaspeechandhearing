@@ -1,0 +1,64 @@
+{
+  "slug": "satnali",
+  "title": "Hearing Aid Clinic for Satnali | Hearing Test Narnaul",
+  "description": "Satnali families can reach our Narnaul hearing clinic in about 60 minutes (45 km) for a hearing test and aid trial. Call 91459 07500.",
+  "h1": "Hearing Test and Hearing Aids for Satnali Families",
+  "answer": "People from Satnali can get a hearing test and hearing aid fitting at Apna Speech & Hearing Clinic on Singhana Road, Narnaul, about 45 km away. The drive through Mahendragarh takes roughly an hour. Audiologist Pankaj Choudhary does the testing himself and explains the audiogram in Hindi or English before any device is suggested.",
+  "hindiLine": "सतनाली से कान की जाँच या सुनने की मशीन के लिए नारनौल आएँ, निकलने से पहले 91459 07500 पर बात कर लें।",
+  "intro": [
+    "Satnali sits on the state highway that links Rewari, Kanina, Mahendragarh and Loharu, so getting to Narnaul is a straight run south through Mahendragarh town. For most households this is a half-day outing, not an expedition. You can leave after morning chores, finish the hearing check, and still be home before evening. That makes it easier to bring along an older parent who dislikes long journeys.",
+    "This page is written for people in Satnali and nearby villages such as Patharwa, Sohari and Jarwa. It explains what happens at the clinic, how to plan the trip by road, bus or train, and what to do when a relative keeps saying 'zor se bolo' or turns the TV louder every month."
+  ],
+  "sections": [
+    {
+      "h2": "Signs a Satnali household should not ignore",
+      "paras": [
+        "Hearing loss that comes with age usually creeps in slowly, and the person affected often notices it last. Family members see it first: missed phone calls, wrong answers in conversation, or quietly pulling away from gatherings.",
+        "Sudden hearing loss, pain, discharge or a blocked feeling after a cold is a different matter. Those need an ENT doctor first, and you will be told so honestly rather than sold a device."
+      ],
+      "bullets": [
+        "Asking people to repeat, especially when several are talking",
+        "TV or mobile volume that bothers others in the house",
+        "Ringing or buzzing in one or both ears (tinnitus)",
+        "A child who does not respond to a call or is late to speak",
+        "One ear clearly weaker than the other"
+      ]
+    },
+    {
+      "h2": "Narnaul in one morning: how the visit runs",
+      "paras": [
+        "Pankaj Choudhary starts with a short talk about what you find difficult. Then come the tests: pure tone audiometry (PTA) in a quiet room, speech audiometry to check how clearly words are understood, and impedance testing (tympanometry) to look at the middle ear. Results are drawn on an audiogram and explained in plain Hindi or English.",
+        "If a hearing aid is advised, you try it in the clinic first and hear your own family's voices through it before any decision. Styles range from behind-the-ear (BTE) and receiver-in-canal (RIC) to small in-the-ear and nearly invisible CIC/IIC models, with rechargeable and Bluetooth versions too."
+      ]
+    },
+    {
+      "h2": "Choosing a machine that suits village life",
+      "paras": [
+        "Dust, heat and sweat matter when picking a device. Someone who spends the day outdoors may do better with a sturdy BTE or a rechargeable model than with a tiny in-canal aid that is fiddly to handle. A person who talks on the phone a lot may prefer Bluetooth streaming. Options are shown across budgets from international brands such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, depending on availability."
+      ]
+    },
+    {
+      "h2": "After the fitting: staying in touch from Satnali",
+      "paras": [
+        "New hearing aids need small adjustments while the brain gets used to sound again. Because Satnali is close, a return visit for fine-tuning is simple to arrange. Between visits, send a WhatsApp message to 91459 07500 if a whistle, a loose dome or a charging problem comes up. Repair and servicing are also handled for all major brands, even if the aid was bought somewhere else."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 45,
+    "minutes": 60,
+    "byRoad": "Follow the state highway from Satnali to Mahendragarh (roughly 25 km), then continue on the Mahendragarh–Narnaul road to Singhana Road in Narnaul.",
+    "byBus": "Satnali has its own bus stand, and a Rajasthan Roadways (RSRTC) service on the Jaipur–Bhiwani route has been reported to run via Satnali and Narnaul. Local services can be irregular, so confirm the return bus before setting out.",
+    "byTrain": "Satnali station (STNL) is on the railway towards Mahendragarh and Rewari, but Narnaul lies on a different line, so road is usually simpler.",
+    "tip": "Carry old reports and any hearing aid you already own; they help the audiologist compare."
+  },
+  "localAreas": ["Satnali", "Patharwa", "Shyampura", "Sohari", "Surehti Jakhar", "Surehti Modian", "Jarwa", "Mahendragarh"],
+  "faqs": [
+    ["How far is the clinic from Satnali and which road do we take?", "The clinic is about 45 km from Satnali, roughly an hour by car. Drive to Mahendragarh on the state highway, then on to Narnaul. It is opposite Krishna Dental Hospital, Gali No. 5, Keshav Nagar, Singhana Road."],
+    ["Can my father hear the hearing aid working before we pay for it?", "Yes. After testing, the suggested aid is set to his hearing loss and he listens through it in the clinic, ideally to voices of family members who came along. Comfort and clarity are discussed before anything is bought."],
+    ["Do you check Satnali children who are slow to talk?", "Yes. A child hearing test is done first to rule out hearing loss, and speech therapy is offered if the child needs help with language. Bring the child when rested, ideally in the morning, and note the words they already use."],
+    ["What should we bring from Satnali on the day?", "Earlier hearing reports, ENT prescriptions, a list of current medicines and any old hearing aid. Also bring a relative who talks with the patient every day, since their voice is useful during the trial."],
+    ["My mother's ear has pain and discharge. Should we still come?", "Pain, discharge or a sudden drop in hearing should be seen by an ENT doctor first. Once the ear is treated, a hearing test in Narnaul will show whether any lasting loss remains and whether an aid will help."]
+  ],
+  "related": ["mahendragarh", "loharu", "kanina"]
+}

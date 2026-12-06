@@ -1,0 +1,63 @@
+{
+  "slug": "ateli",
+  "title": "Hearing Aid Fitting & Follow-Up near Ateli Mandi",
+  "description": "Ateli Mandi is only about 20 km from our Narnaul clinic, so tuning visits after a hearing aid fitting are quick. Call 91459 07500.",
+  "h1": "Hearing Aid Tuning and Follow-Up Care for Ateli Mandi",
+  "answer": "For Ateli residents, the nearest place for a hearing test and hearing aid fitting with an audiologist is Apna Speech & Hearing Clinic, Singhana Road, Narnaul. It sits roughly 20 km away, about 30 minutes by NH 11 or a short passenger train ride. Pankaj Choudhary handles testing, fitting and every later adjustment himself.",
+  "hindiLine": "अटेली मंडी से कान की मशीन की सेटिंग ठीक करवानी हो या नई सुनने की मशीन लेनी हो, नारनौल क्लिनिक बस आधे घंटे दूर है।",
+  "intro": [
+    "Buying a hearing aid is not a single event. The first fitting is a starting point, and the real comfort usually comes after two or three small adjustments once the wearer has used it at home, in the anaj mandi and on the phone. For that reason, distance matters. A clinic you can reach in half an hour is one you will actually return to.",
+    "Ateli Mandi is one of the closest towns to our Narnaul clinic. Whether you trade grain, run a shop on the bazaar road or farm in Bachhod or Kanti, a fine-tuning stop can fit around a normal working day. This page explains why follow-up matters and how to make those short trips easy."
+  ],
+  "sections": [
+    {
+      "h2": "Why the First Month After Fitting Matters Most",
+      "paras": [
+        "When someone wears a hearing aid for the first time, many everyday sounds feel strange: the pressure cooker whistle, a tractor passing, their own chewing. The brain has to relearn what is normal. During this phase the settings are kept a little gentle and then raised in steps.",
+        "Pankaj Choudhary plans these steps with you. He notes what you found hard, such as voices in a busy shop or a ceiling fan sounding too loud, and adjusts the programme on the computer while you wait."
+      ]
+    },
+    {
+      "h2": "Common Reasons People from Ateli Come Back",
+      "paras": ["Most return visits are short and practical. Typical ones include:"],
+      "bullets": [
+        "Speech sounds clear at home but blurred in the crowded mandi",
+        "Whistling or feedback when the hand goes near the ear",
+        "The rechargeable aid not holding charge through a long day",
+        "Ear tip or dome feels loose or sore",
+        "Phone calls need a separate Bluetooth setting",
+        "Ringing in the ears returns at night and needs tinnitus guidance"
+      ]
+    },
+    {
+      "h2": "Getting a First Kaan Ki Jaanch Done",
+      "paras": [
+        "If you have never been tested, the visit begins with pure tone audiometry in a quiet booth, speech tests to check how well words are understood, and impedance testing to look at the eardrum. You get the result explained on the spot in Hindi or English. If the problem looks medical, such as discharge, pain or a sudden drop in hearing, you will be referred to an ENT specialist before any device is discussed.",
+        "When an aid is suitable, you can trial styles that sit behind the ear, inside the canal, or nearly invisible in it, from brands like Phonak, Signia, Oticon and Starkey, depending on what is in stock."
+      ]
+    },
+    {
+      "h2": "Making Short Trips Work Around Mandi Work",
+      "paras": [
+        "Message us on WhatsApp first. Many small issues, like a battery door or a Bluetooth pairing, can be sorted with a photo or a quick call. If a visit is needed, tell us the time you will reach Narnaul so the session can start without a long wait. Repairs on older devices of any major brand can be checked on the same trip."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 20,
+    "minutes": 30,
+    "byRoad": "The Rewari–Narnaul highway, now NH 11, runs through Ateli straight into Narnaul. By car or bike it is roughly a 30-minute drive.",
+    "byBus": "Ateli has its own bus stand, and Haryana Roadways buses on the Rewari–Narnaul road stop there. Get down at Narnaul and take an auto to Singhana Road.",
+    "byTrain": "Ateli station lies on the Rewari–Narnaul railway line, and passenger services running towards Phulera stop at both Ateli and Narnaul. Check the current schedule before travelling.",
+    "tip": "Carry your hearing aid, charger and the small case it came in on every follow-up, so the audiologist can clean and check everything together."
+  },
+  "localAreas": ["Bachhod", "Kanti", "Bihali", "Katkai", "Khairani", "Kunjpura", "Rajpura", "Saidpur", "Gokalpur", "Tigra"],
+  "faqs": [
+    ["How many follow-up visits will I need after getting a hearing aid?", "Most people need two or three short sessions in the first couple of months, then a check every so often. Because Ateli is close to Narnaul, these stops are easy. Some adjustments can even be guided over WhatsApp without travelling at all."],
+    ["Can I take the train from Ateli to Narnaul for my appointment?", "Yes. Ateli station is on the Rewari–Narnaul line, and passenger trains stop at both stations. Timings change, so check the railway app first, then take an auto from Narnaul station to Singhana Road."],
+    ["My hearing aid whistles when I wear a turban or put a phone to my ear. Is it broken?", "Usually not. Whistling often comes from a loose fit or a setting that needs a change. Bring it in and the audiologist will check the dome or mould and adjust the feedback control."],
+    ["I bought my aid elsewhere. Will you still tune or repair it?", "We service hearing aids of all major brands. Fine-tuning a device from another source depends on the model and its software, so call 91459 07500 with the brand name and we will tell you before you come."],
+    ["Is it fine to wear a hearing aid in the dust of the grain market?", "Yes, with some care. Wipe it each evening with a dry cloth, keep it in its case at night, and avoid touching it with oily hands. Ask during your visit about filters and dust protection for your model."]
+  ],
+  "related": ["kanina", "mahendragarh", "rewari"]
+}

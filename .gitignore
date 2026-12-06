@@ -1,0 +1,5 @@
+# private / local only
+leads/
+.claude/settings.local.json
+node_modules/
+*.log

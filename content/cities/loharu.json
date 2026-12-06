@@ -1,0 +1,61 @@
+{
+  "slug": "loharu",
+  "title": "Loharu Hearing Aid & Kaan Ki Machine | Narnaul Clinic",
+  "description": "Loharu to our Narnaul hearing clinic is about 65 km via Satnali and Mahendragarh. Test, trial and fitting with one audiologist. Call 91459 07500.",
+  "h1": "Hearing Test and Kaan Ki Machine near Loharu, at Narnaul",
+  "answer": "Loharu residents can come to Apna Speech & Hearing Clinic, opposite Krishna Dental Hospital on Singhana Road, Narnaul. The distance is about 65 km, around 85 minutes by road through Satnali and Mahendragarh. Audiologist Pankaj Choudhary tests hearing personally and can plan the whole consultation in one visit if you call ahead.",
+  "hindiLine": "लोहारू से कान की मशीन, सुनने की जाँच या पुरानी मशीन की रिपेयर के लिए नारनौल में संपर्क करें।",
+  "intro": [
+    "Loharu is a junction town in Bhiwani district, where the Rewari–Sadulpur railway meets the line to Sikar, and the Anaaj Mandi built in 1937 under Sir Aminuddin Ahmed Khan still anchors local trade. Life here moves between fields, the grain market and the station, so a trip to Narnaul has to fit into an already full week.",
+    "Below you will find a plain explanation of when a hearing check is needed, what the clinic in Narnaul does, how to reach it from Loharu and villages like Gignow, Behal or Barwas, and what help looks like after you go home. Each section is short, so an older relative can read it on a phone without strain."
+  ],
+  "sections": [
+    {
+      "h2": "When 'kam sunai deta hai' becomes a daily problem",
+      "paras": [
+        "Many people put up with poor hearing until it causes embarrassment: missing a rate called out at the mandi, misunderstanding a phone call, or not catching what a grandchild says. Hearing loss also leaves people tired and quiet in company. An audiometry test turns that vague feeling into clear numbers, measured in decibels for each ear."
+      ]
+    },
+    {
+      "h2": "Inside the Narnaul clinic",
+      "paras": [
+        "Testing is done by Pankaj Choudhary himself, not handed to an assistant. It includes pure tone audiometry, speech audiometry to check word clarity, and impedance audiometry for the eardrum and middle ear. You leave knowing the type and degree of loss, explained in Hindi or English, and what can realistically be expected from a device. Infections or sudden loss are sent to an ENT doctor."
+      ]
+    },
+    {
+      "h2": "Price brackets, styles and a trial first",
+      "paras": [
+        "Families often ask about cost before anything else. Because needs differ, choices are shown across several budgets rather than one fixed package. You can try the recommended aid before buying and compare, say, a basic BTE against a rechargeable RIC with Bluetooth. Brands include Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, subject to availability."
+      ]
+    },
+    {
+      "h2": "Old machine not working? Repair and service",
+      "paras": [
+        "If a hearing aid is dead, crackling or whistling, bring it in. Servicing covers all major brands, whether or not the aid was bought in Narnaul. Often the cause is a clogged wax filter, a cracked tube or a weak battery contact. Where a new part is needed, you are told before work starts."
+      ]
+    },
+    {
+      "h2": "Keeping in touch from Loharu",
+      "paras": [
+        "After fitting, send questions on WhatsApp to 91459 07500. A short video of the aid, or a description of when the sound bothers you, is usually enough to decide whether a visit is needed or a quick tip will do."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 65,
+    "minutes": 85,
+    "byRoad": "Take the Loharu–Satnali–Mahendragarh state highway to Mahendragarh, then the Mahendragarh–Narnaul road into Narnaul.",
+    "byBus": "Haryana Roadways buses serve Loharu and Satnali; reaching Narnaul generally means changing at Mahendragarh. Check the return connection before leaving.",
+    "byTrain": "Loharu Junction is on the Rewari–Sadulpur and Sikar–Loharu lines, but neither passes through Narnaul, so road travel is more practical.",
+    "tip": "If you bring an old hearing aid for repair, carry its charger or spare batteries as well."
+  },
+  "localAreas": ["Gignow", "Dhigawa Jattan", "Sohansra", "Bisalwas", "Kasni Kalan", "Barwas", "Behal", "Sudhiwas", "Surpura Kalan"],
+  "faqs": [
+    ["Which route from Loharu to Narnaul is easiest?", "Most drivers use the state highway through Satnali to Mahendragarh and then continue to Narnaul. It is about 65 km and roughly 85 minutes. The clinic is on Singhana Road in Keshav Nagar, near Canal Colony."],
+    ["Is there a direct train from Loharu to Narnaul?", "No. Loharu Junction connects towards Rewari, Sadulpur and Sikar, while Narnaul sits on the Rewari–Phulera route. Changing trains takes much longer than driving, so road is the sensible choice for this trip."],
+    ["Can a hearing aid trial be done before we decide?", "Yes. After testing, the suggested aid is programmed for your loss and you listen through it in the clinic. Compare at least two options if budget is a concern, and decide only once speech sounds clear and comfortable."],
+    ["My grandfather hears sounds but not words. Why?", "This is common with age-related or noise-related loss. High-pitch sounds such as 's', 'sh' and 'f' fade first, so words blur together. Speech audiometry measures this, and a properly set hearing aid can make conversation clearer, though results vary with the degree of loss."],
+    ["Do you test young children from Loharu villages?", "Yes. If a child does not turn to sounds, speaks very little for their age or gets repeated ear infections, a child hearing test is advised. Infections go to an ENT doctor first; speech therapy is available where needed."]
+  ],
+  "related": ["satnali", "pilani", "mahendragarh"]
+}

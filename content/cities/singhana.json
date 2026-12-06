@@ -1,0 +1,68 @@
+{
+  "slug": "singhana",
+  "title": "Hearing Aid & Hearing Test for Singhana | Narnaul",
+  "description": "Singhana residents: hearing tests and hearing aid trials in Narnaul, about 25 km away on Singhana Road itself. Call or WhatsApp 91459 07500.",
+  "h1": "Hearing Test and Hearing Aids for Singhana, Right on Singhana Road",
+  "answer": "People from Singhana can get a hearing test and hearing aid fitting at Apna Speech & Hearing Clinic in Narnaul, about 25 km or roughly 35 minutes away. The clinic stands on Singhana Road itself, in Keshav Nagar, Canal Colony, so you follow one road almost to the door. Audiologist Pankaj Choudhary does the testing.",
+  "hindiLine": "सिंघाना से कान की जाँच या कान की मशीन के लिए नारनौल में सिंघाना रोड पर ही हमारा क्लिनिक है।",
+  "intro": [
+    "If you live in Singhana, reaching us is about as easy as a trip across the state line can be. Head east towards Narnaul, cross into Haryana and stay on the same road: our clinic is on Singhana Road in Narnaul, opposite Krishna Dental Hospital, Gali No. 5, Keshav Nagar. Because so much of the journey is one straight route, a hearing check can be fitted into an ordinary errand day.",
+    "Hearing loss rarely announces itself. A grandmother turns the TV up a little more each month, a worker misses a shout across the yard, a shopkeeper keeps asking customers to repeat a price. Pankaj Choudhary, our audiologist, examines each person himself, explains the audiogram in Hindi or English, and only after that discusses whether a hearing aid makes sense for you."
+  ],
+  "sections": [
+    {
+      "h2": "Copper Belt Work and What Noise Does to the Ear",
+      "paras": [
+        "Hindustan Copper describes a long copper belt that begins at Singhana in the north and runs south past Khetri. Mining and the work around it bring drilling, blasting, crushers and heavy trucks. Loud sound over many shifts slowly damages the tiny hair cells inside the inner ear. The high pitches go first, which is why people say they can hear someone talking but cannot make out the words.",
+        "That kind of loss cannot be reversed, but it can be measured and managed. Earplugs or earmuffs on noisy days protect whatever hearing you still have."
+      ],
+      "bullets": [
+        "Sounds like 's', 'f' and 'th' seem to disappear",
+        "A ringing or hissing remains after a noisy shift",
+        "Conversation in a crowded market feels tiring",
+        "Family members say you speak too loudly"
+      ]
+    },
+    {
+      "h2": "Inside the Testing Room",
+      "paras": [
+        "The first step is pure tone audiometry: you wear headphones and press a button each time you catch a faint beep. Speech audiometry then checks how clearly you understand words, not just whether you hear them. An impedance test, also called tympanometry, looks at the eardrum and middle ear. If the results point to an infection or a sudden drop in hearing, we refer you to an ENT doctor first, because that needs medical treatment rather than a device."
+      ]
+    },
+    {
+      "h2": "Wear It First, Decide Later",
+      "paras": [
+        "Nobody from Singhana is asked to buy a device on the spot. You get a trial so you can judge the sound in your own voice and surroundings. Styles range from behind-the-ear (BTE) and receiver-in-canal (RIC) to custom in-the-ear, ITC, CIC and nearly invisible IIC models, with rechargeable and Bluetooth options. We work with makers such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, though stock of each varies, and we suggest choices that fit different budgets."
+      ]
+    },
+    {
+      "h2": "When a Child Is Slow to Talk",
+      "paras": [
+        "Parents in Singhana sometimes notice that a toddler does not turn to a call or uses fewer words than cousins of the same age. A child hearing test tells you whether hearing is part of the reason. If speech needs support, speech therapy sessions in Narnaul can follow, with simple practice ideas to use at home."
+      ]
+    },
+    {
+      "h2": "Repairs and Fine-Tuning After the Fitting",
+      "paras": [
+        "An aid that whistles, goes dead or sounds muffled can often be fixed. We service hearing aids from all major brands, including ones bought elsewhere. After any new fitting we schedule follow-up visits to adjust the settings, and quick questions can go over WhatsApp, so a small problem does not have to wait for your next trip."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 25,
+    "minutes": 35,
+    "byRoad": "Drive east on the Singhana–Narnaul road, part of the NH-11 corridor that links Singhana, Pacheri and Narnaul. In Narnaul the clinic is on Singhana Road itself, in Canal Colony.",
+    "byBus": "RSRTC and private buses run frequently between Singhana and Narnaul. From Narnaul bus stand, take a short auto ride to Keshav Nagar on Singhana Road.",
+    "byTrain": null,
+    "tip": "Call or WhatsApp 91459 07500 before leaving to confirm timings, and carry any old hearing aid or earlier test report."
+  },
+  "localAreas": ["Manota Kalan", "Muradpur", "Moi Sadda", "Thali", "Khanpur", "Pacheri Kalan", "Dumoli Khurd", "Bhaisawata Kalan", "Khetri Nagar"],
+  "faqs": [
+    ["Is the clinic actually on Singhana Road?", "Yes. Apna Speech & Hearing Clinic is on Singhana Road in Narnaul, opposite Krishna Dental Hospital, Gali No. 5, Keshav Nagar, Canal Colony. Coming from Singhana you stay on that road into Narnaul, which makes it one of the simplest routes for our patients."],
+    ["I spent a long time working near the Khetri copper mines. Should I get tested?", "It is a good idea. Drilling, blasting and heavy machinery can cause gradual noise-induced hearing loss, usually in the high pitches first. A hearing test shows how much has changed and whether a hearing aid or simple ear protection would help you now."],
+    ["Can an elderly parent manage the bus trip from Singhana?", "Many older people do, since buses between Singhana and Narnaul are frequent and the ride is short. It helps if a family member comes along to hear the results and the hearing aid advice. Call ahead so the appointment is ready when you arrive."],
+    ["Will you repair a hearing aid I bought somewhere else?", "Yes. We service and repair hearing aids from all major brands. Bring the device, its charger if it has one, and any paperwork. If a repair is not practical, the audiologist will explain the options."],
+    ["Our toddler in Singhana speaks very little. Where do we start?", "Start with a child hearing test so you know whether hearing is involved. If hearing is fine or once it is managed, speech therapy can help with words and sentences. The audiologist explains each step to parents in Hindi or English."]
+  ],
+  "related": ["khetri", "buhana", "chirawa"]
+}

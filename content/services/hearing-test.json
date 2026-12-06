@@ -1,0 +1,142 @@
+{
+  "slug": "hearing-test",
+  "title": "Hearing Test in Narnaul | Audiometry & Tympanometry",
+  "description": "Hearing test in Narnaul by audiologist Pankaj Choudhary: pure tone audiometry, speech test and tympanometry, explained in Hindi. Call 91459 07500.",
+  "h1": "Hearing Test in Narnaul: Audiometry, Speech Test and Tympanometry",
+  "hi": "कान की जाँच (सुनने की जाँच)",
+  "short": "Hearing Test",
+  "answer": "At Apna Speech & Hearing Clinic in Keshav Nagar, Singhana Road, Narnaul, audiologist Pankaj Choudhary performs a full hearing test: pure tone audiometry, speech audiometry and tympanometry. You get a printed audiogram, the type and degree of any hearing loss, and a clear explanation in Hindi or English. Call or WhatsApp 91459 07500 to book.",
+  "intro": [
+    "Many people in Narnaul and the villages around it live with unclear hearing for years before anyone checks it. Family members usually notice first, when the TV volume keeps rising. A proper कान की जाँच takes the guesswork away. It measures exactly how softly you can hear each pitch, in each ear, and shows whether the problem sits in the outer, middle or inner ear.",
+    "Our hearing assessment is done in a quiet test room with calibrated equipment, and Pankaj Choudhary carries out every step himself. The whole visit usually takes thirty to forty-five minutes. You leave knowing what the numbers mean, whether you need a hearing aid, a doctor, or simply a check again next year. If the result points to an ear infection, wax blockage or sudden hearing loss, we refer you to an ENT doctor first."
+  ],
+  "sections": [
+    {
+      "h2": "Three tests that make up a complete hearing evaluation",
+      "paras": [
+        "A single beep test is not enough to plan treatment. A complete evaluation combines three measurements, and each answers a different question about your ears."
+      ],
+      "bullets": [
+        "Pure tone audiometry (PTA): you wear headphones and press a button each time you hear a beep. Tones run from low pitch (250 Hz) to high pitch (8000 Hz). A small bone vibrator behind the ear then tests the inner ear directly.",
+        "Speech audiometry: you repeat words played at different loudness levels. This shows the softest level at which you understand speech and how clearly you hear words once they are loud enough, which matters a lot when choosing a hearing aid.",
+        "Impedance audiometry (tympanometry): a soft probe in the ear canal changes the air pressure gently for a few seconds. It checks how the eardrum moves and whether there is fluid, negative pressure or stiffness in the middle ear."
+      ]
+    },
+    {
+      "h2": "How to read your audiogram",
+      "paras": [
+        "The audiogram is a graph of your hearing thresholds, meaning the softest sound you heard about half the time. Pitch (frequency in hertz) runs left to right, from deep sounds to sharp ones. Loudness in decibels hearing level (dB HL) increases down the chart, so marks lower on the chart mean worse hearing. By convention a red circle marks the right ear and a blue cross marks the left ear; bone conduction uses brackets or arrow-like symbols.",
+        "Audiologists often draw the 'speech banana' on the chart. It is a banana-shaped zone, roughly between 250 and 8000 Hz and about 20 to 60 dB HL, where the sounds of everyday conversation fall. Vowels sit in the low, louder part; consonants such as s, f, th and sh sit in the high, soft part. If your thresholds fall below part of the banana, you miss those sounds. That is why many people say they hear but cannot understand."
+      ]
+    },
+    {
+      "h2": "Degrees of hearing loss in dB HL",
+      "paras": [
+        "The degree is usually based on the average of your thresholds at 500, 1000 and 2000 Hz. The scale below follows the one used by the American Speech-Language-Hearing Association (ASHA); other systems, including the WHO grades, use slightly different cut-offs."
+      ],
+      "bullets": [
+        "Normal: up to 15 dB HL",
+        "Slight: 16 to 25 dB HL. Soft speech in noise can be missed.",
+        "Mild: 26 to 40 dB HL. Whispers and distant voices are hard to catch.",
+        "Moderate: 41 to 55 dB HL. Normal conversation needs effort, especially in groups.",
+        "Moderately severe: 56 to 70 dB HL. Speech must be loud to be understood.",
+        "Severe: 71 to 90 dB HL. Only shouted speech or loud sounds are heard.",
+        "Profound: 91 dB HL or more. Most speech is not heard without amplification or an implant."
+      ]
+    },
+    {
+      "h2": "Conductive, sensorineural or mixed: finding where the problem lies",
+      "paras": [
+        "Comparing air conduction (headphones) with bone conduction (vibrator) tells us the type. When bone conduction is normal but air conduction is poor, the gap points to a conductive loss: something is blocking sound in the ear canal or middle ear, such as wax, a perforated eardrum, fluid or otosclerosis. Many of these are treatable, so we refer you to an ENT doctor.",
+        "When both lines drop together, the loss is sensorineural, meaning the inner ear (cochlea) or hearing nerve is affected. Age-related hearing loss and damage from years of loud machinery, tractors, generators or firing practice fall in this group. It is usually permanent and is managed with hearing aids. A mixed loss has both parts at once."
+      ]
+    },
+    {
+      "h2": "What your tympanogram type means",
+      "paras": [
+        "The tympanogram is a curve, and its shape is grouped using the Jerger system. It describes middle ear function; it does not measure hearing level by itself."
+      ],
+      "bullets": [
+        "Type A: normal peak and pressure. The middle ear is moving well.",
+        "Type As: shallow peak, a stiff system, sometimes seen with otosclerosis.",
+        "Type Ad: very tall peak, an overly loose eardrum or a break in the tiny ear bones.",
+        "Type B: flat line. Often fluid behind the eardrum; with a large ear canal volume it can mean a hole in the eardrum.",
+        "Type C: peak shifted to negative pressure, linked to a blocked Eustachian tube after a cold, allergy or sinus trouble."
+      ]
+    },
+    {
+      "h2": "When you should book a check",
+      "paras": [
+        "Hearing loss is common and often missed. According to WHO, over 5% of the world's population, around 430 million people, need rehabilitation for disabling hearing loss, and WHO also notes that over 25% of people older than 60 are affected by disabling hearing loss.",
+        "Book a test if you often ask people to repeat, struggle in crowded places like weddings or the mandi, hear ringing in the ears, or have worked around loud noise. Adults above sixty benefit from a baseline test even without complaints. Sudden hearing loss in one ear is an emergency: see an ENT doctor the same day if possible, because early medical treatment matters."
+      ]
+    }
+  ],
+  "steps": [
+    [
+      "Short history",
+      "Pankaj Choudhary asks about your hearing difficulty, noise exposure, ear discharge, ringing and medical history."
+    ],
+    [
+      "Ear examination",
+      "The ear canal and eardrum are checked with an otoscope to rule out wax or infection before testing."
+    ],
+    [
+      "Audiometry and tympanometry",
+      "Pure tone, speech and impedance tests are done in a quiet room, one ear at a time."
+    ],
+    [
+      "Audiogram explained",
+      "Your graph is explained in Hindi or English, including the degree, the type and what it means for daily life."
+    ],
+    [
+      "Next step agreed",
+      "You get a clear plan: hearing aid trial, ENT referral, tinnitus advice or a repeat test date."
+    ]
+  ],
+  "faqs": [
+    [
+      "How long does a hearing test take at the Narnaul clinic?",
+      "A full adult evaluation with pure tone audiometry, speech audiometry and tympanometry usually takes thirty to forty-five minutes. If a hearing aid trial follows on the same day, plan for extra time. People travelling from far away can call ahead so the test, counselling and trial are arranged in one visit."
+    ],
+    [
+      "Is a hearing test painful?",
+      "No. You only listen to beeps and words through headphones and press a button. Tympanometry feels like a light pressure change in the ear for a few seconds, similar to the feeling in a lift or on a hill road. Nothing enters deep into the ear and no injection is used."
+    ],
+    [
+      "What does a hearing test cost in Narnaul?",
+      "Fees depend on which tests are needed, for example audiometry alone or with tympanometry and speech tests. Please call or WhatsApp 91459 07500 and the clinic will tell you the current charges before you come."
+    ],
+    [
+      "Can my old audiogram from another place be used?",
+      "Bring it along. Older reports help us see whether your hearing has changed. However, hearing aids should be programmed from a recent test, ideally done within the last few months, so a fresh audiogram is usually taken before fitting."
+    ],
+    [
+      "What is the difference between a hearing test and an ENT check?",
+      "An ENT doctor examines and treats ear disease with medicines or surgery. An audiologist measures how well you hear and fits and adjusts hearing aids. The two work together: if your test shows infection, a hole in the eardrum or sudden loss, we refer you to an ENT doctor."
+    ],
+    [
+      "Can someone come with me for the कान की जाँच?",
+      "Yes, and we encourage it. A family member often notices difficulties you may not, and it helps when they hear the explanation of the audiogram and any hearing aid advice directly."
+    ],
+    [
+      "Kaan ki jaanch kaise hoti hai?",
+      "Kaan ki jaanch mein dard nahi hota. Aap headphone lagakar halki beep sunte hain aur batate hain kab awaaz aayi (PTA). Phir shabd sunkar dohraate hain (speech audiometry) aur eardrum ka chhota test hota hai (tympanometry). Report usi din samjhayi jaati hai."
+    ]
+  ],
+  "keywords": [
+    "hearing test in Narnaul",
+    "audiometry test Narnaul",
+    "कान की जाँच नारनौल",
+    "PTA test near me Narnaul",
+    "tympanometry test Narnaul",
+    "audiologist in Narnaul",
+    "hearing test price Narnaul",
+    "kaan ki jaanch Narnaul"
+  ],
+  "related": [
+    "hearing-aids",
+    "tinnitus-treatment",
+    "child-hearing-test"
+  ]
+}

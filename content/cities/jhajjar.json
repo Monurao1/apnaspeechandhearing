@@ -1,0 +1,66 @@
+{
+  "slug": "jhajjar",
+  "title": "Hearing Aid Trial for Jhajjar Patients | Narnaul Clinic",
+  "description": "Coming from Jhajjar? Our Narnaul clinic is about 95 km (130 min) away, and we plan the test, counselling and hearing aid trial in one trip. Call 91459 07500.",
+  "h1": "Planning a Hearing Check from Jhajjar: One Well-Organised Visit to Narnaul",
+  "answer": "From Jhajjar, the drive to Apna Speech & Hearing Clinic in Narnaul covers about 95 km and takes around 130 minutes via Rewari. The clinic is on Singhana Road in Keshav Nagar, Narnaul. Audiologist Pankaj Choudhary does the hearing test himself and, when you call ahead, sets up the counselling and hearing aid trial on the same day.",
+  "hindiLine": "झज्जर से आ रहे हैं? पहले फ़ोन कर दें, ताकि कान की जाँच और सुनने की मशीन का ट्रायल एक ही दिन में हो जाए।",
+  "intro": [
+    "Jhajjar is one of the farther towns we serve, and we are upfront about that: a round trip to Narnaul takes a good part of the day. That is exactly why we treat visitors from Jhajjar differently. Instead of a quick test and a 'come back next week', the whole appointment is mapped out in advance so you leave with answers, a trial experience and a written plan.",
+    "People here speak a strong Haryanvi, and our audiologist Pankaj Choudhary explains results in simple Hindi that matches it, or in English if you prefer. Bring whoever helps the patient at home. When the family understands the audiogram, it becomes much easier to support a parent through the first weeks of wearing a hearing aid."
+  ],
+  "sections": [
+    {
+      "h2": "Your Day, Step by Step",
+      "paras": [
+        "Here is how a typical long-distance visit runs once you have phoned or sent a WhatsApp message to 91459 07500:"
+      ],
+      "bullets": [
+        "Leave Jhajjar early and travel down NH 352 to Rewari, then NH 11 to Narnaul",
+        "Arrive at Keshav Nagar, Singhana Road, and rest a few minutes before testing",
+        "Case history, ear examination and pure tone audiometry",
+        "Speech audiometry and tympanometry to complete the picture",
+        "Results explained, options discussed, and a hearing aid worn on trial",
+        "Head home with care instructions and a WhatsApp contact for questions"
+      ]
+    },
+    {
+      "h2": "Rail and Road Links Worth Knowing",
+      "paras": [
+        "The Rohtak–Jhajjar–Rewari railway line opened in 2013, so Jhajjar station now has trains to Rewari Junction. From Rewari you can change to a train on the Phulera line that halts at Narnaul. It suits people who dislike long car journeys, though you should check the day's timings with Indian Railways.",
+        "By road, Jhajjar is on NH 352, which runs south to Rewari. At Rewari, join NH 11, the Rewari–Narnaul highway, and continue through Ateli. Haryana Roadways buses also link Rewari with Narnaul if you are changing buses."
+      ]
+    },
+    {
+      "h2": "For Families Linked with NCI-AIIMS at Badsa",
+      "paras": [
+        "The National Cancer Institute of AIIMS operates at Badsa in Jhajjar district, and families from the area may have a relative being treated there. Certain chemotherapy medicines, such as cisplatin, are known to affect hearing in some patients. This is general information, not a reason to stop any treatment. Ask the oncology team whether hearing monitoring is advised, and if new ringing or muffled hearing appears, mention it to them promptly.",
+        "Once treatment is complete and the doctors agree, we can carry out a detailed hearing assessment and discuss whether a hearing aid would help."
+      ]
+    },
+    {
+      "h2": "Choosing Well When You Cannot Pop Back Easily",
+      "paras": [
+        "Distance changes priorities. For Jhajjar patients we lean towards sturdy, easy-care devices: rechargeable BTE or RIC models that avoid hunting for batteries in a village shop, and models from widely serviced brands such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron (availability varies). Options are offered across budgets.",
+        "Later fine-tuning still needs a clinic visit, but routine doubts about cleaning, charging or a whistling sound are often settled over WhatsApp. We also repair and service major brands, and offer tinnitus management, child hearing tests and speech therapy."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 95,
+    "minutes": 130,
+    "byRoad": "Take NH 352 from Jhajjar south to Rewari, then follow NH 11 (Rewari–Narnaul highway) via Ateli into Narnaul.",
+    "byBus": "Reach Rewari first, then board a Haryana Roadways bus from Rewari to Narnaul.",
+    "byTrain": "Jhajjar station is on the Rohtak–Rewari line. Ride to Rewari Junction and change to a Phulera-line train that stops at Narnaul; check timings first.",
+    "tip": "Because of the distance, always call or WhatsApp to confirm timings and book a slot before leaving Jhajjar, and carry water and snacks for elderly travellers."
+  },
+  "localAreas": ["Badsa", "Dighal", "Beri", "Matanhail", "Salhawas", "Bir Chhuchhakwas", "Gokalgarh"],
+  "faqs": [
+    ["Is a 95 km trip from Jhajjar worth it just for a hearing test?", "It is worth it if the visit is planned properly. We combine the test, explanation and a hearing aid trial into one appointment for Jhajjar patients who call ahead, so the long journey produces a clear decision rather than just a report."],
+    ["Can we come by train from Jhajjar station?", "Yes. Trains run from Jhajjar towards Rewari Junction, where you can change for Narnaul. Timings differ by day, so confirm them with Indian Railways and allow a short auto ride from Narnaul station to Singhana Road."],
+    ["My uncle in Dighal had cancer treatment and now struggles to hear. Can you help?", "We can assess his hearing in detail once his treating doctors are comfortable with it. Bring his treatment summary. If the loss is suitable for amplification, he can try a hearing aid during the same visit."],
+    ["What if the hearing aid needs adjusting after we return to Jhajjar?", "Send a WhatsApp message first; many small issues are solved that way. If computer fine-tuning is required, we will schedule a return visit and try to complete all pending adjustments at once to save you extra trips."],
+    ["Will the audiologist understand our Haryanvi?", "Yes. Pankaj Choudhary explains every result in plain Hindi, and elderly patients are encouraged to speak the way they normally do at home. Family members are welcome to sit in and join the discussion, so nothing important gets lost in translation."]
+  ],
+  "related": ["kosli", "rewari", "charkhi-dadri"]
+}

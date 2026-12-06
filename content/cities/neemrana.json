@@ -1,0 +1,70 @@
+{
+  "slug": "neemrana",
+  "title": "Hearing Aid Clinic for Neemrana | Audiology in Narnaul",
+  "description": "Neemrana to our Narnaul hearing clinic is about 60 km, roughly 80 min via Behror. Personal audiometry and a hearing aid trial first. Call 91459 07500.",
+  "h1": "Hearing Care for Neemrana, Just Across the Border in Narnaul",
+  "answer": "Neemrana residents can reach Apna Speech & Hearing Clinic in Narnaul, Haryana, about 60 km or 80 minutes away by road through Behror. The clinic is opposite Krishna Dental Hospital on Singhana Road, Keshav Nagar. Audiologist Pankaj Choudhary carries out your hearing evaluation in person and offers a hearing aid trial before purchase.",
+  "hindiLine": "नीमराना से बहरोड़ होकर नारनौल पहुँचें, कान की जाँच करवाएँ और सुनने की मशीन खरीदने से पहले ट्रायल ज़रूर लें।",
+  "intro": [
+    "Neemrana sits on the Delhi–Jaipur corridor in Rajasthan's Kotputli-Behror district, and it is no longer only known for its hilltop fort, now a heritage hotel. The Japanese industrial zone set up by RIICO at Majrakath had drawn more than fifty Japanese companies by 2022, including names such as Daikin and Nissin Brake, alongside other units in the wider Neemrana industrial area.",
+    "Narnaul lies just across the state border, closer than many people in this belt expect. At our clinic, the audiologist Pankaj Choudhary personally runs each hearing assessment, explains what it means in Hindi or English, and only then talks about devices. Ear infections or sudden hearing changes are referred to an ENT specialist."
+  ],
+  "sections": [
+    {
+      "h2": "Industrial Jobs and Long-Term Ear Health",
+      "paras": [
+        "Workplaces that make compressors, auto parts or moulded components often have zones where noise stays high through the shift. Safety teams in such plants usually issue hearing protection; the protection only works if it is worn properly and consistently. A plug that sits halfway out, or muffs lifted to chat with a colleague, lets in far more sound than people realise.",
+        "Noise damage builds silently. There is no pain, just a slow fading of high-pitched sounds, so words like 'six' and 'fix' begin to blur together. Keeping your own copy of a baseline audiogram, taken outside work, gives you an independent record you can compare with later results."
+      ]
+    },
+    {
+      "h2": "Who Should Get Tested Sooner",
+      "paras": [
+        "Consider booking an appointment if you or someone at home fits any of these:"
+      ],
+      "bullets": [
+        "Works in a noisy plant section and notices ringing in the ears on the way home",
+        "Is over sixty and avoids phone calls or family gatherings",
+        "Has had repeated ear infections or a past ear operation",
+        "Is a child who does not turn to their name or is slow to start talking",
+        "Already owns a hearing aid that whistles, sounds weak or has stopped working"
+      ]
+    },
+    {
+      "h2": "Your Route from Neemrana to Narnaul",
+      "paras": [
+        "The usual road plan is NH 48 to Behror, a short run of under 20 km, then follow the Behror–Narnaul road for roughly 35 km. Because you cross from Rajasthan into Haryana, carry your usual vehicle papers. Public transport between the two towns is less direct, so a car or shared taxi is usually the easiest choice for elderly patients."
+      ]
+    },
+    {
+      "h2": "Devices, Trials and What Comes After",
+      "paras": [
+        "We fit BTE, RIC, ITE/ITC and CIC/IIC hearing aids, including rechargeable and Bluetooth models, sourced from leading international brands such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, subject to availability. There are choices for different budgets, and you try the shortlisted device before committing.",
+        "After fitting, a follow-up visit lets the audiologist refine the sound once you have used it at home and at work. Quick questions go by WhatsApp. We also service hearing aids of every major brand, manage tinnitus, test children's hearing and provide speech therapy."
+      ]
+    },
+    {
+      "h2": "Coming as a Group from Neemrana",
+      "paras": [
+        "Since the trip takes planning, families often prefer to bring two or three people together, for example a worker who wants a baseline test and a grandparent who needs a hearing aid. Tell us in advance how many are coming, and we will arrange the appointments one after another so nobody waits around unnecessarily."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 60,
+    "minutes": 80,
+    "byRoad": "Drive along NH 48 from Neemrana to Behror, then take the Behror–Narnaul road into Narnaul.",
+    "byBus": null,
+    "byTrain": null,
+    "tip": "Call or WhatsApp 91459 07500 to confirm timings before leaving Neemrana, and save the clinic location (Singhana Road, near Krishna Dental Hospital) on your phone map."
+  },
+  "localAreas": ["Majrakath", "Ghiloth", "Shahjahanpur", "Mandhan", "Behror", "Neemrana Fort area"],
+  "faqs": [
+    ["Can Rajasthan residents from Neemrana visit a clinic in Haryana?", "Yes. There is no restriction on where you get a hearing test or buy a hearing aid. Simply bring an identity document and any earlier medical reports. The visit, test and trial work the same way for patients from either state."],
+    ["I work at a Japanese company in Majrakath. Is a personal hearing test still useful if the plant does checks?", "A personal test gives you your own detailed audiogram and a chance to ask questions privately. It can also include speech audiometry and tympanometry. Keep the report safely so you can compare it with any future workplace results."],
+    ["How long does the drive from Neemrana take?", "Plan for about 80 minutes for roughly 60 km via Behror, depending on highway traffic. Leaving early in the morning usually means an easier drive and a calmer start to the appointment for older travellers."],
+    ["Which hearing aid suits someone who works in a factory?", "It depends on the test results and the work environment. Many people prefer discreet RIC or CIC styles, while rechargeable models suit long shifts. Hearing aids are not ear protection, so in loud areas you must still follow the plant's protection rules."],
+    ["Can you repair a hearing aid my mother bought in Alwar or Jaipur?", "We service and repair hearing aids of all major brands regardless of where they were bought. Bring the device and its charger or batteries. After inspection, we will explain whether it can be fixed on the spot or needs parts."]
+  ],
+  "related": ["behror", "mundawar", "bawal"]
+}

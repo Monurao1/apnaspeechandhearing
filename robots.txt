@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /book.php
+
+Sitemap: https://apnaspeechandhearing.com/sitemap.xml

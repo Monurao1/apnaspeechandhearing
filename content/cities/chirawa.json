@@ -1,0 +1,70 @@
+{
+  "slug": "chirawa",
+  "title": "Chirawa Hearing Aid & Audiometry Clinic in Narnaul",
+  "description": "Chirawa to Narnaul is about 60 km on NH-11. Plan a hearing test, explanation in Hindi and a hearing aid trial in one morning. WhatsApp 91459 07500.",
+  "h1": "Hearing Aids and Audiometry for Chirawa, via NH-11 to Narnaul",
+  "answer": "From Chirawa, you can reach Apna Speech & Hearing Clinic in Narnaul, about 60 km or around 80 minutes along NH-11 through Singhana. Audiologist Pankaj Choudhary tests hearing and fits hearing aids at the clinic on Singhana Road, Keshav Nagar, Canal Colony, opposite Krishna Dental Hospital.",
+  "hindiLine": "चिड़ावा से कान की मशीन और सुनने की जाँच के लिए NH-11 से सीधे नारनौल पहुँचें।",
+  "intro": [
+    "Chirawa is the largest town in its tehsil and sits on the Jhunjhunu–Singhana stretch of NH-11. For a hearing appointment, that highway is your friend: drive east through Singhana and Pacheri and you reach Narnaul in a little over an hour. Starting early means the test, discussion and trial can all be finished by early afternoon.",
+    "People from Chirawa often speak Shekhawati at home, a Rajasthani language that blends into Haryanvi closer to the border. You do not need to switch to formal Hindi at the clinic. Describe your trouble in your own words; the audiologist will explain the audiogram in plain Hindi, or in English if you prefer."
+  ],
+  "sections": [
+    {
+      "h2": "Planning the Morning from Chirawa",
+      "paras": [
+        "Message 91459 07500 a day ahead and mention you are coming from Chirawa. We then set aside enough time for the full assessment, counselling and a hearing aid trial in one sitting. Bring earlier reports, a list of medicines, and any hearing aid you already own. If you use the bus, keep the clinic address saved on your phone to show an auto driver in Narnaul."
+      ]
+    },
+    {
+      "h2": "Problems That Bring People In",
+      "paras": [
+        "Hearing complaints usually fall into a few groups. Age-related hearing loss develops slowly in both ears and makes speech sound unclear. Noise-induced loss comes from loud work or service life. Tinnitus is a ringing, hissing or buzzing heard without any outside source. Wax blockage, infection or a sudden one-sided drop are different; those go to an ENT doctor, and we refer you if the test suggests it."
+      ]
+    },
+    {
+      "h2": "Hearing Aid Styles, Explained Without Jargon",
+      "paras": [
+        "During the trial you can feel the difference between styles yourself. Each suits a different degree of loss, ear shape and lifestyle:"
+      ],
+      "bullets": [
+        "BTE (behind the ear): sturdy, easy to handle, suits stronger losses",
+        "RIC (receiver in canal): small body, natural sound, very popular",
+        "ITE and ITC: custom-made to sit inside the ear",
+        "CIC and IIC: tucked deep in the canal, hardly visible",
+        "Rechargeable models: no tiny batteries to change",
+        "Bluetooth models: calls and video go straight to the aids"
+      ]
+    },
+    {
+      "h2": "Ex-Servicemen in Chirawa: Why High Pitches Fade",
+      "paras": [
+        "In a district famous for sending men to the army, many Chirawa households include a veteran. Gunfire and engine noise mostly harm the part of the inner ear that handles high pitches, so voices of women and children can become harder to follow than men's. A test shows the exact pattern, and modern aids can be programmed to boost just those frequencies."
+      ]
+    },
+    {
+      "h2": "Brands, Budgets and Aftercare",
+      "paras": [
+        "We fit devices from international makers including Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, subject to availability, and show options at several price levels. Fine-tuning visits follow the fitting, WhatsApp support covers small questions in between, and repairs are handled for all major brands."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 60,
+    "minutes": 80,
+    "byRoad": "Follow NH-11 east from Chirawa to Singhana, about 25 km, then continue through Pacheri to Narnaul and turn onto Singhana Road for the clinic.",
+    "byBus": "Booking sites list RSRTC buses between Chirawa and Narnaul, and many services run from Chirawa to Singhana, where Narnaul buses are frequent.",
+    "byTrain": "Chirawa station (CRWA) is on the Sikar–Loharu line, which does not pass through Narnaul, so the road is the practical choice.",
+    "tip": "Leave Chirawa early in the morning so the full assessment and trial do not feel rushed."
+  },
+  "localAreas": ["Sultana", "Kirhwana", "Nijampura", "Shyopura", "Bigodna", "Bakhtawarpura", "Ojtu", "Adooka", "Gothra Lamba", "Surajgarh"],
+  "faqs": [
+    ["How far is the Narnaul clinic from Chirawa by road?", "It is about 60 km, roughly 80 minutes by car along NH-11 via Singhana and Pacheri. In Narnaul, ask for Singhana Road, Keshav Nagar, Canal Colony; the clinic is opposite Krishna Dental Hospital."],
+    ["Can I take a train from Chirawa to Narnaul?", "Not conveniently. Chirawa station lies on the Sikar–Loharu line, which does not reach Narnaul. A car or an RSRTC bus is the simpler way to come, and booking sites list buses running between Chirawa and Narnaul."],
+    ["My grandmother only speaks Shekhawati. Will she understand the results?", "Yes. The audiologist explains results in simple Hindi and checks that the patient and family follow each point. Shekhawati speakers usually find this easy, and a family member is welcome to sit in."],
+    ["Which hearing aid style suits a retired soldier?", "It depends on the audiogram, ear shape and how he uses the phone. Many veterans with high-pitch loss do well with RIC or BTE models, and Bluetooth helps with calls. A trial lets him compare before deciding."],
+    ["Do I need an ENT doctor or an audiologist first?", "If there is pain, discharge or a sudden loss, see an ENT doctor first. For gradual difficulty hearing speech, start with an audiologist. If our test shows a medical problem, we will refer you."],
+    ["What should I bring from Chirawa for the appointment?", "Bring any earlier hearing reports, your medicine list, current hearing aids with chargers, and a family member who talks with you daily. Their observations help in setting the aid correctly."]
+  ],
+  "related": ["pilani", "singhana", "jhunjhunu"]
+}

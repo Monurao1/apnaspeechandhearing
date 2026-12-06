@@ -1,0 +1,63 @@
+{
+  "slug": "nangal-chaudhary",
+  "title": "Hearing Aid & Noise Hearing Test near Nangal Chaudhary",
+  "description": "Crusher, truck or tractor noise affecting your ears? Our Narnaul clinic is about 25 km from Nangal Chaudhary on NH 148B. Call 91459 07500.",
+  "h1": "Hearing Check for Nangal Chaudhary Workers Exposed to Machine Noise",
+  "answer": "Workers and farmers from Nangal Chaudhary can get a full hearing assessment at Apna Speech & Hearing Clinic, Singhana Road, Canal Colony, Narnaul. The distance is about 25 km, around 35 minutes up NH 148B. Audiologist Pankaj Choudhary tests for noise-induced loss, explains the findings, and fits a trial hearing aid if one is needed.",
+  "hindiLine": "क्रशर या ट्रैक्टर के शोर से कान में सीटी या कम सुनाई देता है? नांगल चौधरी से नारनौल आकर कान की जाँच करवाएँ।",
+  "intro": [
+    "Nangal Chaudhary tehsil has more stone crushing units than any other part of Mahendragarh district, according to reports filed before the National Green Tribunal. Add the dumpers on NH 148B, tube-well engines, threshers at harvest, and now construction for the Integrated Multi-Modal Logistics Hub, and many people here spend their working day around loud machines.",
+    "Noise damage is slow and painless. It does not hurt, it does not bleed, and it cannot be undone once the inner ear cells are lost. The good news is that it can be measured early and further harm can be limited. This page is for crusher staff, drivers, mechanics and farmers who want to know where their ears stand."
+  ],
+  "sections": [
+    {
+      "h2": "How Machine Noise Damages the Ear",
+      "paras": [
+        "Inside the inner ear are thousands of tiny hair cells that turn sound into nerve signals. Very loud sound, day after day, wears these cells out. The first ones to go are those for high pitches around 4,000 Hz, so an audiogram of a crusher worker often shows a typical notch at that point.",
+        "Early on you may only feel ringing after a shift or find that voices sound dull in the evening. Later, consonants like s, f and th disappear from speech, and people seem to mumble even in a quiet room."
+      ]
+    },
+    {
+      "h2": "Warning Signs for Crusher, Transport and Farm Workers",
+      "paras": ["Get your ears tested if any of these sound familiar:"],
+      "bullets": [
+        "Buzzing or whistling in the ears after work that lasts into the night",
+        "You need to shout to talk to someone standing an arm's length away at the site",
+        "Family says the TV is too loud",
+        "Phone calls in the cab or on the tractor are hard to follow",
+        "You hear but cannot make out the words"
+      ]
+    },
+    {
+      "h2": "Protecting the Hearing You Still Have",
+      "paras": [
+        "Ear plugs or ear muffs, worn every time the machine is running, are the cheapest protection there is. Foam plugs need to be rolled thin and pushed well in to work. Take short breaks away from the noise, and keep the radio in the truck low so your ears get some rest.",
+        "If you already have tinnitus, the clinic can teach simple steps to manage it, including sound therapy. Getting a baseline audiogram now also means any future change can be spotted quickly."
+      ]
+    },
+    {
+      "h2": "When a Hearing Aid Makes Sense",
+      "paras": [
+        "If the test shows a loss that is affecting daily talk, a hearing aid can bring back many of the soft speech sounds. For people who work outdoors in dust, sturdy behind-the-ear models are often easier to clean, while rechargeable and Bluetooth options suit drivers who take calls on the move. You can try a device in the clinic before deciding, and models are available at different price levels from makers like ReSound, Oticon, Widex and Unitron.",
+        "Ear infections, discharge or a sudden one-sided drop are medical problems, and in such cases Pankaj Choudhary will send you to an ENT doctor rather than fit an aid."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 25,
+    "minutes": 35,
+    "byRoad": "NH 148B passes through Nangal Chaudhary and runs north to Narnaul, a drive of roughly 35 minutes in normal traffic.",
+    "byBus": "Buses run along the Nangal Chaudhary–Narnaul road through the day. Get off at Narnaul and take an auto to Singhana Road, Canal Colony.",
+    "byTrain": null,
+    "tip": "Try to come before your shift or on a rest day. Ears tested straight after a noisy shift can show a temporary dip, so a quiet morning gives a truer result."
+  },
+  "localAreas": ["Nayan", "Budhwal", "Akoli", "Antri", "Khatoli Ahir", "Dostpur", "Mosampur", "Thanwas", "Lujota", "Gothari", "Sirohi Bahali"],
+  "faqs": [
+    ["I work at a stone crusher near Nangal Chaudhary. How often should I get my hearing checked?", "A first test now gives a baseline. After that, a repeat check every twelve months is sensible for anyone working near crushers or heavy engines, or sooner if you notice ringing or muffled speech. Early detection lets you protect your ears before the loss affects daily life."],
+    ["Will a hearing aid make the crusher noise even louder?", "Modern hearing aids have noise control that lowers sudden loud sounds while keeping speech clear. Still, a hearing aid is not ear protection. At the site you should use plugs or muffs, and wear the aid for talking with family and on the phone."],
+    ["Can noise-induced hearing loss be reversed?", "No. Once the inner ear cells are damaged they do not grow back, and no medicine or oil changes that. What we can do is measure the loss, stop it getting worse through protection, and use a hearing aid to make speech easier to hear."],
+    ["Is there a railway station in Nangal Chaudhary for reaching Narnaul?", "For most people road travel on NH 148B is the practical way. A car, bike or bus reaches Narnaul in about 35 minutes, and an auto from the Narnaul bus stand gets you to the clinic."],
+    ["I drive a truck and hear ringing only on my window side. Should I worry?", "One-sided ringing or loss should always be checked. Wind and engine noise from an open window can affect the ear nearer to it, but other causes are possible too. The audiologist will test both ears and refer you to an ENT doctor if needed."]
+  ],
+  "related": ["nizampur", "behror", "kotputli"]
+}

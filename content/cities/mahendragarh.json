@@ -1,0 +1,64 @@
+{
+  "slug": "mahendragarh",
+  "title": "Hearing Aid for Mahendragarh Families | Narnaul Clinic",
+  "description": "Hearing aid help for Mahendragarh elders, about 25 km away in Narnaul on NH 148B. Hearing test, trial before buying. Call 91459 07500.",
+  "h1": "Hearing Test and Hearing Aids for Mahendragarh Elders and Ex-Servicemen",
+  "answer": "People from Mahendragarh can visit Apna Speech & Hearing Clinic on Singhana Road, Canal Colony, Narnaul. It is about 25 km and roughly 35 minutes by road on NH 148B. Audiologist Pankaj Choudhary does the hearing test himself, explains the audiogram in Hindi or English, and lets you try a hearing aid before you decide.",
+  "hindiLine": "महेंद्रगढ़ से माता-पिता की कान की जाँच और सुनने की मशीन के लिए नारनौल आएँ, पहले ट्रायल लें फिर फ़ैसला करें।",
+  "intro": [
+    "In many Mahendragarh homes the first person to notice a hearing problem is not the patient. It is a son on leave from the army, or a daughter-in-law who has to repeat the same sentence three times. Bauji keeps the TV loud, says \"haan\" without understanding, and slowly stops joining talk at the chaupal. Age-related hearing loss creeps in quietly, and most elders simply adjust to it.",
+    "Our clinic is in Narnaul, not in Mahendragarh, but the drive down NH 148B is short. We designed this page for families who are planning that trip for a parent: what the visit looks like, how ex-servicemen with gunfire-related loss are handled, and how to make one outing cover the test, the counselling and a hearing aid trial."
+  ],
+  "sections": [
+    {
+      "h2": "Signs That Your Parent Needs a Kaan Ki Jaanch",
+      "paras": [
+        "Older people rarely complain. Watch for small changes instead. Hearing loss linked to ageing usually hits the high pitches first, so voices sound muffled and women's and children's speech becomes hard to follow."
+      ],
+      "bullets": [
+        "Asks people to repeat, especially in a crowd or at a wedding",
+        "Mixes up words like \"das\" and \"bees\" on the phone",
+        "Turns the TV or radio up until neighbours notice",
+        "Avoids satsang, panchayat meetings or family functions",
+        "Hears a constant ringing or hissing, which many call kaan mein seeti"
+      ]
+    },
+    {
+      "h2": "Ex-Servicemen and Noise from Service Days",
+      "paras": [
+        "The Mahendragarh area has a long army tradition, and many households here sent sons to both World Wars and to later service. Firing ranges, artillery and engine noise can leave a permanent dip in hearing at certain pitches, often with tinnitus. This kind of loss is usually in both ears and gets worse with age.",
+        "During the test Pankaj Choudhary checks each ear at every pitch, then runs speech audiometry to see how clearly words are understood, not just whether sound is heard. Tympanometry checks the eardrum and middle ear. If he finds signs of infection, wax blockage needing medical care, or a sudden drop, he will send you to an ENT doctor first."
+      ]
+    },
+    {
+      "h2": "What Happens on Visit Day",
+      "paras": [
+        "Bring the old hearing aid if your parent has one, any previous reports, and a list of medicines. The audiologist sits with the patient and one family member, so somebody else also understands the results. After the audiogram, he explains in plain Hindi which sounds are being missed and what kind of device would help.",
+        "Then comes the trial. Your parent wears a hearing aid in the clinic, talks to you, listens to a phone call, and tells us how it feels. Styles range from behind-the-ear models with bigger buttons, which suit shaky fingers, to small receiver-in-canal and rechargeable designs that avoid tiny batteries. We stock options across budgets from Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, though stock varies by model."
+      ]
+    },
+    {
+      "h2": "Helping an Elder Get Used to Sunne Ki Machine",
+      "paras": [
+        "The brain needs some weeks to adjust to sounds it has not heard clearly for a long time. Start with a few hours a day in a quiet room, then add the market and family gatherings. Speak face to face and a little slower, without shouting. When something feels too sharp or too soft, a short follow-up visit lets us fine-tune the settings, and between visits you can send questions on WhatsApp."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 25,
+    "minutes": 35,
+    "byRoad": "NH 148B connects Mahendragarh directly to Narnaul, so most families come by car or jeep in about 35 minutes. The clinic is on Singhana Road in Canal Colony.",
+    "byBus": "Haryana Roadways buses run from the Mahendragarh bus stand to Narnaul. From the Narnaul bus stand, take an auto to Singhana Road.",
+    "byTrain": "Mahendragarh station is on the Rewari–Sadulpur line, which does not pass through Narnaul, so road travel is the practical choice.",
+    "tip": "Plan a mid-morning start so an elderly parent is not rushed, and phone 91459 07500 a day earlier so the test and trial can be done in one sitting."
+  },
+  "localAreas": ["Jant", "Pali", "Bucholi", "Bhagdana", "Nangal Sirohi", "Mandola", "Bawania", "Deroli Jat", "Kothal Kalan", "Malra"],
+  "faqs": [
+    ["My father served in the army and hears ringing all day. Can you help?", "Yes. Tinnitus after noise exposure is common in former soldiers. We measure his hearing, check how loud and what pitch the ringing seems to be, and talk about sound therapy and hearing aids with tinnitus features. We cannot promise the ringing will vanish, but most people find it much easier to live with."],
+    ["Can my mother try the hearing aid before we pay for it?", "Yes. A trial is part of every fitting. She wears the device in the clinic, hears your voice and a phone call through it, and only then do you decide. You can also compare two styles side by side to see which feels more comfortable."],
+    ["How long does the full visit from Mahendragarh take?", "Including the drive both ways, keep about half a day. The test itself is shorter, but counselling and the trial need unhurried time, especially with an older patient. Call ahead so we can keep the slot ready when you reach Narnaul."],
+    ["Is there a direct train from Mahendragarh to Narnaul?", "No. Mahendragarh station sits on the Rewari–Sadulpur route, and Narnaul is on a different line. A car or a Haryana Roadways bus along NH 148B is quicker and simpler, especially with an elderly parent."],
+    ["My uncle's old hearing aid stopped working. Do you repair it?", "We service and repair hearing aids of all major brands. Bring it along with the charger or batteries. If the repair is not worth it, we will tell you honestly and show replacement options in different price ranges."]
+  ],
+  "related": ["kanina", "satnali", "ateli"]
+}

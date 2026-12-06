@@ -1,0 +1,68 @@
+{
+  "slug": "pilani",
+  "title": "Hearing Aid Fitting for Pilani | Audiologist, Narnaul",
+  "description": "Pilani students, staff and families: hearing tests, tinnitus care and hearing aid trials in Narnaul, about 70 km away. Call 91459 07500 first.",
+  "h1": "Hearing Tests and Hearing Aid Fitting for Pilani, at Our Narnaul Clinic",
+  "answer": "Residents of Pilani can get a full hearing evaluation and hearing aid trial at Apna Speech & Hearing Clinic in Narnaul, about 70 km or around 95 minutes by road. Audiologist Pankaj Choudhary sees patients at Singhana Road, Keshav Nagar, Canal Colony, opposite Krishna Dental Hospital. Call 91459 07500 to plan the visit.",
+  "hindiLine": "पिलानी से कान की जाँच, टिनिटस या सुनने की मशीन के लिए पहले फ़ोन करें, फिर नारनौल आएँ।",
+  "intro": [
+    "Pilani is unlike most towns in Shekhawati. BITS Pilani and the CSIR lab CEERI sit side by side here, so the town mixes students from across India, teachers, scientists and long-settled local families. Hearing needs differ widely across that mix, from a student worried about ringing after loud music to a retired professor who struggles in seminars.",
+    "Our clinic is in Narnaul, so a visit takes some planning. The payoff is an unhurried session with the audiologist himself: a proper test battery, an explanation you can follow in Hindi or English, and the chance to try a hearing aid in real conditions before spending money on one."
+  ],
+  "sections": [
+    {
+      "h2": "Lecture Halls, Labs and Listening Effort",
+      "paras": [
+        "In a campus town, hearing is tested every day in classrooms, meetings and phone calls. A mild loss that goes unnoticed at home can make a large hall with a fan running feel exhausting. People often describe hearing the voice but missing the words, especially from the back row.",
+        "Students who listen through earphones at high volume for many hours are also at risk. A simple rule: if someone beside you can hear your music, it is too loud. A baseline audiogram is a sensible step for anyone who notices muffled hearing after a concert or a long study session with headphones."
+      ]
+    },
+    {
+      "h2": "Tinnitus That Keeps You Awake",
+      "paras": [
+        "Tinnitus is a sound such as ringing, hissing or humming that only you hear. It is often linked to noise exposure or hearing loss, and stress can make it feel louder. There is no switch that turns it off, but it can usually be made far less bothersome. After testing, we explain what is likely behind it and build a management plan, which may include sound enrichment, counselling and, where hearing loss is present, hearing aids."
+      ]
+    },
+    {
+      "h2": "Hearing Aids That Fit a Busy Schedule",
+      "paras": [
+        "For working professionals, two features matter most:"
+      ],
+      "bullets": [
+        "Rechargeable batteries: charge overnight, wear all day",
+        "Bluetooth streaming: calls and online meetings play directly in the aids",
+        "Discreet RIC, CIC or IIC shapes for people who prefer a low profile",
+        "Sturdier BTE models for older users who want easy handling"
+      ]
+    },
+    {
+      "h2": "Children, Speech and School Readiness",
+      "paras": [
+        "If a child often says 'what?', ignores calls from another room or has unclear speech, a child hearing test is the first step. Where needed, speech therapy can follow, with guidance for parents to continue at home between sessions."
+      ]
+    },
+    {
+      "h2": "When to See an ENT Doctor Instead",
+      "paras": [
+        "Some symptoms need medical care before any hearing aid: sudden hearing loss in one ear, ear pain, discharge, or dizziness. If the test suggests a medical cause, Pankaj Choudhary will refer you to an ENT doctor. Sudden loss in particular should be checked without delay."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 70,
+    "minutes": 95,
+    "byRoad": "Drive south from Pilani to Chirawa, then take NH-11 east through Singhana and Pacheri into Narnaul, where the clinic is on Singhana Road.",
+    "byBus": "Booking sites list RSRTC buses on the Pilani–Narnaul route; you can also change at Chirawa or Singhana for Narnaul-bound buses.",
+    "byTrain": "BITS Pilani's own travel note gives Loharu and Sadulpur junctions, about 25 km away, as the nearby rail points, and neither offers a direct line to Narnaul.",
+    "tip": "Choose a day without classes or lab duties, and message the clinic a day before so the full test and trial fit one visit."
+  },
+  "localAreas": ["Vidyavihar", "Pilani Rural", "Bhgina", "Kaji", "Kajra", "Bhoja Ka Bas", "Rayla", "Sardarpura", "Khudaniya", "Bangothri Kalan", "Chhapra", "Bishanpura"],
+  "faqs": [
+    ["Is there a reason for a BITS student to get a hearing test?", "If you notice muffled hearing or ringing after concerts, parties or long headphone use, yes. A baseline audiogram shows whether there is early noise damage and gives you a record to compare against. It also tells you how careful you need to be with volume."],
+    ["Can a hearing aid connect to my laptop for online meetings?", "Many Bluetooth hearing aids stream audio from phones, and some connect to laptops directly or through a small accessory. During the trial, test it with your own devices so you know how it performs before deciding."],
+    ["How do you treat tinnitus for someone from Pilani?", "We test your hearing, explain the likely cause and create a management plan. That can include sound therapy, counselling on sleep and stress, and hearing aids if there is hearing loss. Follow-up can continue partly over WhatsApp."],
+    ["Is it worth travelling 70 km from Pilani for a hearing aid?", "The trip is manageable in one day. Calling ahead means the audiologist plans the test, counselling and trial together, so the journey covers everything. Later adjustments and small questions can often be handled on WhatsApp."],
+    ["My son, aged five, does not answer from another room. What should we do?", "Book a child hearing test. It checks whether hearing is affected and, if it is, what kind of help is needed. Speech therapy can follow if his speech also needs support."]
+  ],
+  "related": ["chirawa", "loharu", "jhunjhunu"]
+}

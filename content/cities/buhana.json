@@ -1,0 +1,64 @@
+{
+  "slug": "buhana",
+  "title": "Hearing Aid Help near Buhana | Ear Test in Narnaul",
+  "description": "From Buhana tehsil, Narnaul is about 35 km away. Get a hearing test, counselling and a hearing aid trial in one planned visit. Call 91459 07500.",
+  "h1": "Hearing Care for Buhana and Its Villages, a Short Drive Away in Narnaul",
+  "answer": "Families from Buhana tehsil can visit Apna Speech & Hearing Clinic in Narnaul, about 35 km away or roughly 50 minutes by car. Audiologist Pankaj Choudhary carries out the hearing test and the hearing aid trial himself. The clinic is on Singhana Road in Keshav Nagar, Canal Colony, opposite Krishna Dental Hospital.",
+  "hindiLine": "बुहाना और आसपास के गाँवों से सुनने की मशीन या कान की जाँच करवानी हो तो नारनौल आइए।",
+  "intro": [
+    "Buhana tehsil is a spread of more than a hundred villages, and for many of them Jhunjhunu city is a long way off. Narnaul, at about 35 km, is often the nearer town. That matters when an older relative needs a hearing check, because a shorter ride means less tiredness and a better chance of coming back for follow-up.",
+    "Jhunjhunu district is widely called the soldiers' district, and that tradition runs through villages around Buhana too. Homes here often have someone who served, someone farming, and grandchildren in school. Each of them can face hearing trouble for different reasons, and this page covers the ones we think matter most to Buhana families."
+  ],
+  "sections": [
+    {
+      "h2": "Signs Buhana Families Usually Notice First",
+      "paras": [
+        "Relatives tend to spot hearing loss before the person who has it. Watch for these patterns at home:"
+      ],
+      "bullets": [
+        "The radio or TV volume keeps creeping up",
+        "Answers do not match the question that was asked",
+        "Phone calls are handed to someone else",
+        "Group talk at a wedding or chaupal becomes hard to follow",
+        "A steady ringing sound in a quiet room at night"
+      ]
+    },
+    {
+      "h2": "For Soldiers and Veterans: Understanding Service Noise",
+      "paras": [
+        "Firing ranges, artillery, armoured vehicle engines and generators produce some of the loudest sounds a person can face at work. Even with protection, repeated exposure can leave a typical pattern on the audiogram: a dip in the high frequencies, often around 4000 Hz. Many people also live with tinnitus, a ringing or buzzing that does not go away.",
+        "This is general information to help you understand the problem. Our role is the hearing test, the explanation and, if useful, a hearing aid trial or tinnitus management plan. Hearing aids with Bluetooth can make phone calls with family much easier."
+      ]
+    },
+    {
+      "h2": "Tractors, Pumps and Farm Noise",
+      "paras": [
+        "If you drive a tractor for long hours, run a thresher at harvest or sit near a diesel pump set, your ears are working hard too. Cotton wool does little; proper foam plugs or earmuffs do far more. A baseline hearing test lets you compare later and catch changes early."
+      ]
+    },
+    {
+      "h2": "One Planned Visit from Buhana",
+      "paras": [
+        "Since you are travelling from a village, call or WhatsApp 91459 07500 a day or two before. We plan the test, counselling and a hearing aid trial for the same visit so you do not have to make repeat trips just to get started. You can compare behind-the-ear, receiver-in-canal and custom in-the-ear styles, including rechargeable ones, from brands such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, depending on stock. Options are offered across budgets.",
+        "If the problem looks medical, such as pus from the ear, pain or hearing that fell suddenly, Pankaj Choudhary will refer you to an ENT doctor before anything else."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 35,
+    "minutes": 50,
+    "byRoad": "From Buhana, most drivers head to the NH-11 corridor near Pacheri Kalan, about 12 km away, then continue east to Narnaul and onto Singhana Road.",
+    "byBus": "RSRTC buses run on the Singhana–Narnaul road. From Buhana, reach Singhana or the highway first, then board a bus bound for Narnaul.",
+    "byTrain": null,
+    "tip": "Bring a family member who talks with the patient daily; their view of everyday hearing problems helps the audiologist set the aid."
+  },
+  "localAreas": ["Amarsar", "Narat", "Badbar", "Dhaka Mandi", "Kalakhari", "Churina", "Nahaniya", "Kalgaon", "Jharoda", "Bhuriwas", "Pacheri Kalan"],
+  "faqs": [
+    ["Is Narnaul closer than Jhunjhunu for people in Buhana?", "For Buhana town, yes. Narnaul is about 35 km by road, while Jhunjhunu is roughly 65 km away. Some villages in the tehsil, such as Churina, even list Narnaul as their nearest railway station."],
+    ["My father served in the army and hears ringing all the time. Can you help?", "Constant ringing, or tinnitus, is common after long exposure to firing and engine noise. We first test his hearing, then explain the result and suggest tinnitus management. If he also has hearing loss, a hearing aid often makes the ringing less noticeable."],
+    ["Can we do everything in one trip from our village?", "Usually, yes. If you call ahead, the hearing test, counselling and a hearing aid trial can be planned for one visit. Fine-tuning later can be combined with any other trip you make to Narnaul."],
+    ["Does a farmer need a hearing test even without problems?", "A baseline test is useful if you work around tractors, threshers or pump sets. It gives a record to compare with later and shows early damage before it affects daily life, so you can start using ear protection in time."],
+    ["What if my mother's ear is painful or leaking?", "Pain or discharge suggests infection, which needs an ENT doctor. Pankaj Choudhary will check and refer you. A hearing aid is considered only after the ear is healthy."]
+  ],
+  "related": ["singhana", "khetri", "chirawa"]
+}

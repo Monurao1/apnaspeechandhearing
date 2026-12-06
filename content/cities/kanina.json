@@ -1,0 +1,62 @@
+{
+  "slug": "kanina",
+  "title": "Hearing Aid Help for Kanina | One-Trip Test in Narnaul",
+  "description": "From Kanina, about 40 km to Narnaul. Plan your hearing test, counselling and hearing aid trial in a single trip. Call 91459 07500 first.",
+  "h1": "One-Trip Hearing Test and Hearing Aid Trial for Kanina Families",
+  "answer": "Kanina families can get a hearing test and hearing aid trial at Apna Speech & Hearing Clinic, opposite Krishna Dental Hospital, Singhana Road, Narnaul. The trip is about 40 km, close to 55 minutes via the Kanina–Sehma–Narnaul road. If you call ahead, audiologist Pankaj Choudhary plans the test, counselling and trial together in one visit.",
+  "hindiLine": "कनीना से नारनौल एक ही चक्कर में कान की जाँच, सलाह और सुनने की मशीन का ट्रायल, पहले फ़ोन करके समय तय कर लें।",
+  "intro": [
+    "For a farming family in Kanina, a day spent travelling is a day away from the fields, the cattle and the house. So when Dadi's hearing starts slipping or a farmer notices ringing after long hours on the tractor, the visit often keeps getting pushed back. Then the problem grows and conversations at home become harder.",
+    "Our answer is to make the journey count. Kanina is around 40 km from the Narnaul clinic, nearer an hour than a few minutes. With a phone call beforehand we can line up the hearing test, the explanation of results and a hearing aid trial so that you go back home with clear answers and a plan, without a second trip just to start."
+  ],
+  "sections": [
+    {
+      "h2": "Planning the Day Before You Leave Kanina",
+      "paras": [
+        "A little preparation saves a lot of time. Call or WhatsApp 91459 07500 and tell us who is coming, the age of the patient, and the main complaint. That way the audiologist knows whether to keep time for a child, an elderly patient or a tinnitus case. Ask to confirm timings on the same call."
+      ],
+      "bullets": [
+        "Bring old reports, prescriptions and any earlier hearing aid",
+        "Bring one family member who talks with the patient every day",
+        "Avoid cleaning the ears with oil or a matchstick the night before",
+        "Note down questions so nothing is forgotten in the clinic"
+      ]
+    },
+    {
+      "h2": "What Fits Into a Single Visit",
+      "paras": [
+        "First comes a short chat about the problem, then a look inside the ears. Pure tone audiometry maps the softest sounds heard at each pitch. Speech audiometry tells us how well words are understood, and impedance testing checks the eardrum and middle ear. Pankaj Choudhary then explains the report in Hindi, keeping it simple enough for everyone in the family to follow, and talks about options for different budgets.",
+        "If a hearing aid is suitable, the patient tries one during the same visit, in the clinic, with family voices and a phone call. You can compare a behind-the-ear model with a smaller canal style before deciding anything."
+      ]
+    },
+    {
+      "h2": "Farm Life, Tractors and Your Ears",
+      "paras": [
+        "Harvest-time threshers, tube-well pumps and tractors without a cabin all add up to a lot of noise. Over time this can cause high-pitch hearing loss and buzzing in the ears. Wearing ear plugs while driving the tractor or running the thresher is a simple habit that protects what hearing you have. If you already notice muffled speech in the evenings, a test will show how much has changed."
+      ]
+    },
+    {
+      "h2": "Staying in Touch After You Return Home",
+      "paras": [
+        "Distance should not leave you stuck. If the aid feels uncomfortable or a setting seems off, send a WhatsApp message or voice note first. Many issues can be solved this way. When a tuning visit is needed, combine it with other work in Narnaul so the trip is worth it. Repairs for most major brands, including Signia, Phonak and Widex, can also be checked during that stop."
+      ]
+    }
+  ],
+  "travel": {
+    "km": 40,
+    "minutes": 55,
+    "byRoad": "The district road through Sehma connects Kanina with Narnaul, about 55 minutes by car. Some families also drive via Mahendragarh and take NH 148B.",
+    "byBus": "Haryana Roadways buses leave from the Kanina bus stand towards Narnaul, some running via Sehma and Ateli. From the Narnaul bus stand, an auto reaches Singhana Road quickly.",
+    "byTrain": "Kanina Khas station is on the Rewari–Mahendragarh line, which does not run to Narnaul, so a train is not a practical option for this trip.",
+    "tip": "Leave early in the morning so the test and trial are done before lunch and you are back in Kanina well before dark."
+  },
+  "localAreas": ["Dhanunda", "Sehlang", "Bhojawas", "Bewal", "Pota", "Kotiya", "Dongra Ahir", "Gudha", "Kemla", "Talwana", "Uchat"],
+  "faqs": [
+    ["We live in a village near Kanina. Can everything be done in one trip to Narnaul?", "In most cases, yes. Phone ahead with the patient's details and we set aside enough time for the test, counselling and a trial on the same day. Only if a medical issue like infection turns up will you need to see an ENT doctor before a fitting."],
+    ["Which bus should we take from Kanina to the clinic?", "Haryana Roadways buses run from Kanina bus stand to Narnaul, and some go via Sehma and Ateli. Timings change, so ask at the stand. From Narnaul bus stand, take an auto to Singhana Road, Canal Colony."],
+    ["My grandmother speaks only Ahirwati. Will she understand the audiologist?", "The explanation is given in simple Hindi, which is close to the local speech, and a family member can sit in to help. The aim is that both the patient and the family understand what the test found and what comes next."],
+    ["My husband drives a tractor all day and says his ears ring. Is a test needed?", "Yes. Ringing after long hours near an engine is often an early sign of noise damage. A test shows if hearing has dropped, and the audiologist will suggest ways to protect his ears and manage the ringing."],
+    ["What if the hearing aid needs adjusting after we go back to Kanina?", "Send a WhatsApp message first. Small problems can often be solved over the phone. If the settings need changing on the computer, plan a short visit when you are next in Narnaul for other work."]
+  ],
+  "related": ["mahendragarh", "ateli", "satnali"]
+}
