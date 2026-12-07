@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { site, center, cities, services, faqsHome } from './data.mjs';
 import { loadContent, rich, sectionsHtml, tocHtml, routeCard, serviceArt } from './pages-inner.mjs';
 import { stylesExplorer } from './styles-explorer.mjs';
+import { brandsSection, productsSection, techSection, credentialCard } from './home-extra.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -72,7 +73,10 @@ const clinicSchema = () => ({
 });
 const personSchema = () => ({
   '@type': 'Person', '@id': PERSON_ID, name: site.owner, honorificPrefix: 'Audiologist', jobTitle: 'Audiologist', image: `${site.domain}/assets/img/pankaj-choudhary.jpg`,
-  ...(site.qualification ? { hasCredential: site.qualification } : {}),
+  hasCredential: [
+    { '@type': 'EducationalOccupationalCredential', name: site.qualificationFull, credentialCategory: 'diploma' },
+    { '@type': 'EducationalOccupationalCredential', name: 'Central Rehabilitation Register (CRR) registration', credentialCategory: 'registration', identifier: site.rci, recognizedBy: { '@type': 'Organization', name: 'Rehabilitation Council of India', url: 'https://rehabcouncil.nic.in/' } },
+  ],
   worksFor: { '@id': ORG_ID }, url: `${site.domain}/about/`, knowsAbout: ['Audiology', 'Hearing aids', 'Hearing test', 'Tinnitus', 'Speech therapy'],
 });
 const crumbSchema = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: `${site.domain}/${it[1]}` })) });
@@ -351,6 +355,9 @@ const homeBody = `
   <p class="stat-src rv">Source: <a href="https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss" target="_blank" rel="noopener">World Health Organization — Deafness and hearing loss fact sheet</a></p>
 </div></section>
 
+${brandsSection({ esc, wa })}
+${productsSection({ esc, wa })}
+
 <section class="sec" id="signs"><div class="wrap check-grid">
   <div>
     <div class="sec-head rv"><span class="eyebrow">30-second self check</span><h2>Is it time for a <em class="mark">hearing test?</em></h2><p class="lead">Hearing loss creeps in slowly — most people wait 7 to 10 years before getting help. Tick what sounds familiar.</p></div>
@@ -410,14 +417,7 @@ const homeBody = `
 <section class="sec" id="hearing-aids"><div class="wrap">
   <div class="sec-head rv"><span class="eyebrow">Hearing aid technology</span><h2>The right hearing aid is the one <em class="mark">made for your ears</em></h2><p class="lead">We fit every major style — from powerful behind-the-ear models to practically invisible in-canal devices — and program each one to your audiogram.</p></div>
   ${stylesExplorer(esc)}
-  <div class="types">
-    ${[
-      ['Rechargeable', 'No tiny batteries. Charge overnight, hear all day.', '<rect x="12" y="22" width="36" height="22" rx="5"/><path d="M48 30h4v6h-4M30 26l-6 8h8l-6 8"/>'],
-      ['Bluetooth', 'Stream phone calls, TV and bhajans directly into your hearing aids.', '<path d="M22 20l20 20-10 10V10l10 10-20 20"/>'],
-      ['AI & Noise Reduction', 'Clearer speech in crowded markets, weddings and family gatherings.', '<path d="M8 32h6l4-10 6 20 6-28 6 28 6-20 4 10h6"/>'],
-    ].map(([h, p, svg]) => `<div class="type rv"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${svg}</svg><div><h3>${h}</h3><p>${p}</p></div></div>`).join('')}
-  </div>
-  <div class="brands rv" aria-label="Hearing aid brands">${['Signia', 'Phonak', 'Oticon', 'ReSound', 'Widex', 'Starkey', 'Unitron', 'Bernafon'].map(b => `<span>${b}</span>`).join('')}</div>
+  ${techSection({ esc, wa })}
   <div style="text-align:center;margin-top:36px" class="rv"><a class="btn btn--cta btn--lg" href="${wa('Hello, please share hearing aid options and prices.')}" target="_blank" rel="noopener">${I.wa}Get hearing aid price on WhatsApp</a></div>
 </div></section>
 
@@ -435,7 +435,7 @@ const homeBody = `
 <section class="sec" id="audiologist"><div class="wrap doc">
   <div class="doc-photo rv">
     ${photo()}
-    <div class="doc-badge"><b>${esc(site.owner)}</b><span>${esc(site.ownerTitle)}${site.qualification ? ' · ' + esc(site.qualification) : ''} · Narnaul</span></div>
+    <div class="doc-badge"><b>${esc(site.owner)}</b><span>${esc(site.ownerTitle)} · RCI Reg. ${esc(site.rci)} · Narnaul</span></div>
   </div>
   <div class="rv">
     <span class="eyebrow">Meet your audiologist</span>
@@ -448,6 +448,7 @@ const homeBody = `
       <li>Fine-tuning and follow-up support after fitting</li>
     </ul>
     <blockquote class="quote">“Hearing is not just about ears — it is about staying connected to the people you love.”</blockquote>
+    ${credentialCard({ esc, site })}
     <div style="margin-top:28px"><a class="btn btn--ghost" href="{R}about/">More about the clinic →</a></div>
   </div>
 </div></section>
@@ -651,16 +652,17 @@ layout({
 <section class="page-hero"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{R}">Home</a></li><li aria-current="page">About</li></ol></nav>
   <div class="doc">
-    <div class="doc-photo">${photo('eager')}<div class="doc-badge"><b>${esc(site.owner)}</b><span>${esc(site.ownerTitle)}${site.qualification ? ' · ' + esc(site.qualification) : ''}</span></div></div>
+    <div class="doc-photo">${photo('eager')}<div class="doc-badge"><b>${esc(site.owner)}</b><span>${esc(site.ownerTitle)} · RCI Reg. ${esc(site.rci)}</span></div></div>
     <div>
       <span class="eyebrow">About the clinic</span>
       <h1>Hearing care that is <em class="mark">personal, honest</em> and close to home</h1>
       <p class="lead">Apna Speech &amp; Hearing Clinic was started by Audiologist ${esc(site.owner)} with one simple belief: people in Narnaul and the surrounding towns deserve the same quality of hearing care as big cities — without the long travel, the crowds or the sales pressure.</p>
-      <!-- TODO: add 2–3 lines about Pankaj's education, registration (RCI no.), years of experience and previous hospitals. This is important for Google E-E-A-T. -->
+      <p>${esc(site.owner)} holds a ${esc(site.qualificationFull)} and is registered with the Rehabilitation Council of India under CRR No. ${esc(site.rci)}.</p>
       ${ctaRow(false)}
     </div>
   </div>
 </div></section>
+<section class="sec" style="padding-top:0"><div class="wrap">${credentialCard({ esc, site })}</div></section>
 <section class="sec sec--white"><div class="wrap">
   <div class="sec-head center"><span class="eyebrow">Our promise</span><h2>What you can expect from us</h2></div>
   <div class="grid3">${[

@@ -8,8 +8,10 @@ export const site = {
   shortName: 'Apna Speech & Hearing',
   owner: 'Pankaj Choudhary',
   ownerTitle: 'Audiologist',
-  // TODO: add real qualification, e.g. 'BASLP, MASLP — RCI Registered'. Left empty = hidden.
-  qualification: '',
+  qualification: 'DHLS',
+  qualificationFull: 'Diploma in Hearing, Language & Speech (DHLS), 2021',
+  rci: 'B100681',
+  rciValidLabel: '22 April 2028',
   phone: '9145907500',
   phoneDisplay: '+91 91459 07500',
   phoneIntl: '+919145907500',

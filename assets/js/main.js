@@ -190,14 +190,16 @@
 /* Hearing aid style explorer tabs */
 (function () {
   document.querySelectorAll('[data-se]').forEach(function (se) {
-    var art = se.querySelector('.se-art'), tabs = se.querySelectorAll('[role=tab]');
+    var art = se.querySelector('.se-photos'), tabs = se.querySelectorAll('[role=tab]');
     function pick(t, focus) {
       tabs.forEach(function (b) {
         var on = b === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
         var p = document.getElementById(b.getAttribute('aria-controls'));
         if (on) p.removeAttribute('data-off'); else p.setAttribute('data-off', '');
       });
-      art.setAttribute('data-show', t.dataset.style); if (focus) t.focus();
+      art.setAttribute('data-show', t.dataset.style);
+      art.querySelectorAll('.se-ph').forEach(function (im) { if (im.classList.contains('se-ph--' + t.dataset.style)) im.removeAttribute('data-off'); else im.setAttribute('data-off', ''); });
+      if (focus) t.focus();
       if (window.gtag) gtag('event', 'hearing_aid_style', { style: t.dataset.style });
     }
     tabs.forEach(function (b, i) {
