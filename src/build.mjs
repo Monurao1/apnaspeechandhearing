@@ -40,9 +40,7 @@ const I = {
   heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg>',
   map: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/></svg>',
 };
-const LOGO = `<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0a8a82"/><g transform="translate(5 3) scale(.86)"><path d="M24 58 C19.5 50 15.5 41 16 31 C16.6 17.5 26.5 8.6 37.6 9 C45.6 9.4 50.2 16 49.5 23.2 L53.8 30.6 C54.4 31.6 53.8 32.8 52.6 32.9 L50.2 33.2 L50.9 36.3 L49 37.8 L50.4 40.2 C51 43.4 48.6 45.3 45.6 45.3 L41.6 45.4 C40.9 49.6 41.4 54 42.8 58 Z" fill="#fff"/><path d="M24.6 27.5 a7.4 7.4 0 0 1 14.8 0 c0 4.3 -3.8 5.5 -3.8 9.1 a4.1 4.1 0 0 1 -7.6 2.1" fill="none" stroke="#0a8a82" stroke-width="3" stroke-linecap="round"/><path d="M28.7 27.8 a3.3 3.3 0 0 1 6.6 0 c0 2 -2 2.6 -2 4.4" fill="none" stroke="#0a8a82" stroke-width="2.6" stroke-linecap="round"/><path d="M56.5 31 L60.5 28.4 M57.5 37 L62.5 37 M56.5 43 L60.5 45.6" stroke="#f5b53f" stroke-width="3.4" stroke-linecap="round"/></g><path d="M7 51 C17 60 33 62 47 55" fill="none" stroke="#f5b53f" stroke-width="3.6" stroke-linecap="round"/></svg>
-`;
-const FAVICON = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">${LOGO.replace(/<svg[^>]*>|<\/svg>/g, '')}</svg>`;
+const LOGO = `<picture><source srcset="{R}assets/img/logo-apna.webp" type="image/webp"><img class="logo-img" src="{R}assets/img/logo-apna.png" alt="Apna Speech &amp; Hearing Clinic" width="361" height="140"></picture>`;
 
 // ---------------- Schema ----------------
 const ORG_ID = `${site.domain}/#clinic`;
@@ -94,7 +92,7 @@ const header = (cur) => `
   <a href="${tel}" aria-label="Call ${esc(site.phoneDisplay)}">${esc(site.phoneDisplay)}</a>
 </div></div>
 <header class="hdr"><div class="wrap">
-  <a class="logo" href="{R}" aria-label="${esc(site.name)} — Home">${LOGO}<span><b>Apna</b><small>Speech &amp; Hearing Clinic</small></span></a>
+  <a class="logo" href="{R}" aria-label="${esc(site.name)} — Home">${LOGO}</a>
   <nav class="nav" aria-label="Main">
     <a href="{R}hearing-test/"${cur === 'hearing-test' ? ' aria-current="page"' : ''}>Hearing Test</a>
     <a href="{R}hearing-aids/"${cur === 'hearing-aids' ? ' aria-current="page"' : ''}>Hearing Aids</a>
@@ -114,7 +112,7 @@ const footer = () => `
 <footer class="ftr"><div class="wrap">
   <div class="ftr-grid">
     <div>
-      <a class="logo" href="{R}">${LOGO}<span><b>Apna</b><small>Speech &amp; Hearing Clinic</small></span></a>
+      <a class="logo logo--card" href="{R}" aria-label="${esc(site.name)} — Home">${LOGO}</a>
       <p>Audiologist-led hearing care by <strong style="color:#fff">${esc(site.owner)}</strong>. Hearing tests, hearing aids, speech therapy and tinnitus care for Narnaul and towns within 100 km.</p>
       <p class="tagline">Aapki Sunai, Aapki Awaaz, <b>Hamari Zimmedari.</b></p>
     </div>
@@ -166,8 +164,8 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">\n` : ''}<link re
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">
 <meta property="og:image" content="${site.domain}/assets/img/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a8a82">
-<link rel="icon" href="${R}assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b5cad">
+<link rel="icon" href="${R}assets/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="${R}assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
@@ -267,7 +265,7 @@ const radar = () => {
     const ang = Math.atan2(dy, dx);
     return { x: C + Math.cos(ang) * s * RAD, y: C - Math.sin(ang) * s * RAD };
   };
-  const rings = [25, 50, 75, 100].map(k => `<circle cx="${C}" cy="${C}" r="${(RAD * Math.sqrt(k / KM)).toFixed(1)}" fill="none" stroke="rgba(127,224,214,${k === 100 ? .45 : .18})" stroke-dasharray="${k === 100 ? '0' : '3 6'}"/><text x="${C + 6}" y="${(C - RAD * Math.sqrt(k / KM) + 16).toFixed(1)}" fill="#6f8fa8" font-size="11" font-family="Plus Jakarta Sans">${k} km</text>`).join('');
+  const rings = [25, 50, 75, 100].map(k => `<circle cx="${C}" cy="${C}" r="${(RAD * Math.sqrt(k / KM)).toFixed(1)}" fill="none" stroke="rgba(154,212,111,${k === 100 ? .45 : .18})" stroke-dasharray="${k === 100 ? '0' : '3 6'}"/><text x="${C + 6}" y="${(C - RAD * Math.sqrt(k / KM) + 16).toFixed(1)}" fill="#6f8fa8" font-size="11" font-family="Plus Jakarta Sans">${k} km</text>`).join('');
   const dots = cities.map(c => {
     const p = pos(c); const right = p.x >= C - 20;
     const ADJ = { Mahendragarh: [-9, 4, 'end'], Kanina: [0, -10, 'middle'], Rewari: [0, -10, 'middle'], Dharuhera: [9, 8, 'start'], Behror: [9, 2, 'start'], 'Nangal Chaudhary': [-9, 8, 'end'], Nizampur: [9, 0, 'start'] };
@@ -275,15 +273,15 @@ const radar = () => {
     return `<a href="{R}${cityUrl(c)}" aria-label="Hearing aid clinic for ${esc(c.name)}"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.5"/><text x="${(p.x + ox).toFixed(1)}" y="${(p.y + oy).toFixed(1)}" text-anchor="${an}">${esc(c.name)}</text></a>`;
   }).join('');
   return `<div class="radar rv"><svg viewBox="0 0 600 600" role="img" aria-label="Map of towns within 100 km of Narnaul served by Apna Speech & Hearing Clinic">
-    <defs><radialGradient id="rg"><stop offset="0" stop-color="#0a8a82" stop-opacity=".35"/><stop offset="1" stop-color="#0a8a82" stop-opacity="0"/></radialGradient>
-    <linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#7fe0d6" stop-opacity="0"/><stop offset="1" stop-color="#7fe0d6" stop-opacity=".35"/></linearGradient></defs>
+    <defs><radialGradient id="rg"><stop offset="0" stop-color="#0b5cad" stop-opacity=".35"/><stop offset="1" stop-color="#0b5cad" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#9ad46f" stop-opacity="0"/><stop offset="1" stop-color="#9ad46f" stop-opacity=".35"/></linearGradient></defs>
     <circle cx="${C}" cy="${C}" r="${RAD}" fill="url(#rg)"/>${rings}
-    <line x1="${C - RAD}" y1="${C}" x2="${C + RAD}" y2="${C}" stroke="rgba(127,224,214,.12)"/><line x1="${C}" y1="${C - RAD}" x2="${C}" y2="${C + RAD}" stroke="rgba(127,224,214,.12)"/>
+    <line x1="${C - RAD}" y1="${C}" x2="${C + RAD}" y2="${C}" stroke="rgba(154,212,111,.12)"/><line x1="${C}" y1="${C - RAD}" x2="${C}" y2="${C + RAD}" stroke="rgba(154,212,111,.12)"/>
     <path class="sweep" d="M${C} ${C} L${C + RAD} ${C} A${RAD} ${RAD} 0 0 0 ${(C + RAD * Math.cos(Math.PI / 5)).toFixed(1)} ${(C - RAD * Math.sin(Math.PI / 5)).toFixed(1)} Z" fill="url(#sw)"/>
     <text x="${C + RAD - 4}" y="${C - 6}" fill="#6f8fa8" font-size="11" text-anchor="end" font-family="Plus Jakarta Sans">E</text><text x="${C + 6}" y="${C - RAD + 14}" fill="#6f8fa8" font-size="11" font-family="Plus Jakarta Sans">N</text>
     ${dots}
-    <circle cx="${C}" cy="${C}" r="16" fill="#e4580f" opacity=".25"><animate attributeName="r" values="10;26;10" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="${C}" cy="${C}" r="9" fill="#e4580f" stroke="#fff" stroke-width="3"/>
+    <circle cx="${C}" cy="${C}" r="16" fill="#3a9f33" opacity=".25"><animate attributeName="r" values="10;26;10" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="${C}" cy="${C}" r="9" fill="#3a9f33" stroke="#fff" stroke-width="3"/>
     <text x="${C}" y="${C + 30}" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="Plus Jakarta Sans">Narnaul Clinic</text>
   </svg></div>`;
 };
@@ -322,7 +320,7 @@ const homeBody = `
 <section class="hero"><div class="wrap hero-grid">
   <div>
     <span class="eyebrow rv">Audiologist-led hearing clinic · Narnaul</span>
-    <h1 class="rv">Hearing Aid Clinic in Narnaul — <span class="wave-word">hear every word<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 Q 20 2 38 12 T 74 12 T 110 12 T 146 12 T 182 12 T 218 12 T 254 12 T 298 12" fill="none" stroke="#f5b53f" stroke-width="4" stroke-linecap="round"/></svg></span> again.</h1>
+    <h1 class="rv">Hearing Aid Clinic in Narnaul — <span class="wave-word">hear every word<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 Q 20 2 38 12 T 74 12 T 110 12 T 146 12 T 182 12 T 218 12 T 254 12 T 298 12" fill="none" stroke="#8cc63f" stroke-width="4" stroke-linecap="round"/></svg></span> again.</h1>
     <p class="hero-hi hi rv">अब हर आवाज़ साफ़ सुनिए — कान की जाँच और कान की मशीन, एक ही जगह।</p>
     <p class="lead rv" data-answer>Personal hearing test by <strong>Audiologist ${esc(site.owner)}</strong>, honest advice and the latest digital hearing aids — tried before you buy. For families in Narnaul, Mahendragarh, Rewari, Charkhi Dadri and every town within 100 km.</p>
     <div class="rv">${ctaRow()}</div>
@@ -336,7 +334,7 @@ const homeBody = `
   <div class="hero-visual rv" aria-hidden="true">
     <div class="rings"><span></span><span></span><span></span><span></span></div>
     <div class="hero-core">
-      <svg class="hero-aid" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="ha" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe9e6"/></linearGradient></defs><path d="M92 38c30 0 46 24 46 52v30c0 12-9 20-20 20h-8" fill="none" stroke="#f5b53f" stroke-width="5" stroke-linecap="round"/><rect x="58" y="44" width="52" height="108" rx="26" fill="url(#ha)"/><rect x="72" y="62" width="24" height="7" rx="3.5" fill="#0a8a82"/><circle cx="84" cy="132" r="5" fill="#0a8a82" opacity=".5"/><path d="M110 140c-2 28 12 40 34 40" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><ellipse cx="152" cy="180" rx="15" ry="11" fill="#fff" opacity=".9"/></svg>
+      <svg class="hero-aid" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="ha" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6e6f7"/></linearGradient></defs><path d="M92 38c30 0 46 24 46 52v30c0 12-9 20-20 20h-8" fill="none" stroke="#8cc63f" stroke-width="5" stroke-linecap="round"/><rect x="58" y="44" width="52" height="108" rx="26" fill="url(#ha)"/><rect x="72" y="62" width="24" height="7" rx="3.5" fill="#0b5cad"/><circle cx="84" cy="132" r="5" fill="#0b5cad" opacity=".5"/><path d="M110 140c-2 28 12 40 34 40" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><ellipse cx="152" cy="180" rx="15" ry="11" fill="#fff" opacity=".9"/></svg>
       <div class="eq">${'<i></i>'.repeat(9)}</div>
     </div>
     <div class="float float--a"><span class="ic">${I.test}</span><span><b>Same-day report</b>Audiogram explained</span></div>
@@ -756,7 +754,5 @@ ${cities.map(c => `- [${c.name}, ${c.state}](${site.domain}/${cityUrl(c)}): ~${c
 - [Contact and booking](${site.domain}/contact/)
 `);
 fs.mkdirSync(path.join(ROOT, 'assets/img'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'assets/img/favicon.svg'), FAVICON);
-fs.writeFileSync(path.join(ROOT, 'assets/img/logo.svg'), FAVICON);
 
 console.log(`Built ${pages.length} pages + 404, sitemap.xml, robots.txt, llms.txt`);

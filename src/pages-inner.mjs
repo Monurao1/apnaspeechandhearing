@@ -53,7 +53,7 @@ export const routeCard = (esc, c, center) => {
   };
   return `<figure class="route-card" aria-label="Route from ${esc(c.name)} to the Narnaul clinic">
   <svg viewBox="0 0 ${W} ${H}" role="img"><title>${esc(c.name)} to Narnaul: about ${c.km} km, ${compass(brg)}</title>
-    <defs><pattern id="g-${c.slug}" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="rgba(10,138,130,.10)"/></pattern></defs>
+    <defs><pattern id="g-${c.slug}" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="rgba(11,92,173,.10)"/></pattern></defs>
     <rect width="${W}" height="${H}" rx="26" fill="url(#g-${c.slug})"/>
     <g class="rc-compass" transform="translate(${W - 44} 44)"><circle r="22"/><path d="M0-15 5 0 0 15-5 0z"/><text y="-26" text-anchor="middle">N</text></g>
     <path d="M${tx.toFixed(1)} ${ty.toFixed(1)} Q ${mx.toFixed(1)} ${my.toFixed(1)} ${nx.toFixed(1)} ${ny.toFixed(1)}" class="rc-path"/>

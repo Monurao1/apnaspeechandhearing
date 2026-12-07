@@ -30,9 +30,8 @@ Upload everything **except** `src/`, `.claude/`, `content/`, `docs/`, `seo/` and
 - [ ] Optional: add clinic photos in WebP format (test room, reception, outside board).
 
 ## Brand / logo
-The `brand/` folder holds the redesigned client logo in the site colours (teal #0a8a82, ink #0d2033, saffron #e4580f, gold #f5b53f):
-- `apna-logo-horizontal.png`: full logo, transparent background, for light backgrounds.
-- `apna-logo-horizontal-white.png`: white text, for dark backgrounds.
-- `apna-logo-horizontal-whitebg.jpg`: on white, for WhatsApp, print and letterheads.
-- `apna-logo-square.png`: 1080×1080, for the Google Business Profile, Facebook and Instagram profile.
-- `apna-logo-icon.svg` / `apna-logo-mark.svg`: the icon alone, vector.
+The site uses the client's original logo, with the site colours taken from it (navy #003e8b, blue #0b5cad, green #3a9f33 / #46ae3b, lime #8cc63f). Files in `brand/`:
+- `apna-logo-original.jpg`: the logo exactly as the client supplied it.
+- `apna-logo-transparent.png`: full logo with tagline, transparent background.
+- `apna-logo-no-tagline-transparent.png`: without the tagline (used in the header).
+- `apna-logo-icon-transparent.png`: the ear and head icon only (used for the favicon).
