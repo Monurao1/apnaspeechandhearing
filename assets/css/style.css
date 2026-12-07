@@ -644,3 +644,10 @@ blockquote.quote{margin:0;padding:22px 26px;border-left:4px solid var(--saffron)
 @media (max-width:600px){.brand-grid{grid-template-columns:1fr 1fr;gap:12px}.prod-grid,.tech-grid{grid-template-columns:1fr}.cred{grid-template-columns:110px 1fr;gap:14px;padding:14px}.brand-card{padding:20px 10px 16px}}
 .se-photos{display:block}
 .se-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+@media (max-width:600px){
+  .prod-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 calc(-1 * var(--gut));padding:4px var(--gut) 14px;scroll-padding-inline:var(--gut);scrollbar-width:none}
+  .prod-grid::-webkit-scrollbar{display:none}
+  .prod{flex:0 0 82%;scroll-snap-align:center}
+  .prod:hover{transform:none}
+  #latest-hearing-aids .sec-head::after{content:"Swipe to see all 6 models →";display:block;margin-top:10px;font-size:.85rem;font-weight:700;color:var(--teal-d)}
+}
