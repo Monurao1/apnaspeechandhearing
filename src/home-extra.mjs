@@ -3,12 +3,12 @@
 // No prices are shown: every price button opens WhatsApp with a ready message.
 
 export const BRANDS = [
+  { id: 'bernafon', name: 'Bernafon', logo: 'bernafon.svg' },
   { id: 'phonak', name: 'Phonak', logo: 'phonak.svg' },
   { id: 'signia', name: 'Signia', logo: 'signia.svg' },
   { id: 'widex', name: 'Widex', logo: 'widex.svg' },
   { id: 'oticon', name: 'Oticon', logo: 'oticon.svg' },
   { id: 'resound', name: 'ReSound', logo: 'resound.svg' },
-  { id: 'bernafon', name: 'Bernafon', logo: 'bernafon.svg' },
 ];
 
 export const PRODUCTS = [
