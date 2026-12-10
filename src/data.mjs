@@ -11,10 +11,11 @@ export const site = {
   qualification: 'DHLS',
   qualificationFull: 'Diploma in Hearing, Language & Speech (DHLS), 2021',
   rci: 'B100681',
-  rciValidLabel: '22 April 2028',
   phone: '9145907500',
   phoneDisplay: '+91 91459 07500',
   phoneIntl: '+919145907500',
+  phone2Display: '+91 99963 39145',
+  phone2Intl: '+919996339145',
   whatsapp: '919145907500',
   email: '', // TODO: add clinic email if any
   address: {

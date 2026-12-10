@@ -1,10 +1,10 @@
-# SEO audit — 2026-12-07
+# SEO audit — 2026-12-10
 
 Pages: 35 · 100/100: 35 · Average: 100.0
 
 | Page | Kind | Score | Words | Unique | Answer | FAQs | Links | Failing |
 |---|---|---|---|---|---|---|---|---|
-| / | home | **100** | 2203/800 | 0% | 35 words | 7/5 | 34/8 | — |
+| / | home | **100** | 2186/800 | 0% | 35 words | 7/5 | 34/8 | — |
 | /hearing-test/ | service | **100** | 1656/1000 | 4% vs tinnitus-treatment | 55 words | 7/5 | 4/3 | — |
 | /hearing-aids/ | service | **100** | 2136/1000 | 4% vs hearing-aid-repair | 52 words | 9/5 | 4/3 | — |
 | /speech-therapy/ | service | **100** | 1548/1000 | 4% vs child-hearing-test | 54 words | 7/5 | 4/3 | — |
@@ -37,5 +37,5 @@ Pages: 35 · 100/100: 35 · Average: 100.0
 | /hearing-aid-clinic-pilani/ | city | **100** | 1021/700 | 5% vs hearing-aid-clinic-chirawa | 53 words | 5/5 | 7/3 | — |
 | /hearing-aid-clinic-jhunjhunu/ | city | **100** | 1009/700 | 6% vs hearing-aid-clinic-behror | 56 words | 5/5 | 7/3 | — |
 | /areas-we-serve/ | hub | **100** | 481/400 | 0% | n/a | 0/0 | 26/10 | — |
-| /about/ | trust | **100** | 458/250 | 1% vs contact | n/a | 0/0 | 8/3 | — |
+| /about/ | trust | **100** | 451/250 | 1% vs contact | n/a | 0/0 | 8/3 | — |
 | /contact/ | trust | **100** | 266/250 | 1% vs about | n/a | 0/0 | 4/3 | — |

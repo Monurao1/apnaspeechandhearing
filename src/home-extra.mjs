@@ -3,7 +3,7 @@
 // No prices are shown: every price button opens WhatsApp with a ready message.
 
 export const BRANDS = [
-  { id: 'bernafon', name: 'Bernafon', logo: 'bernafon.svg' },
+  { id: 'bernafon', name: 'Bernafon', logo: 'bernafon.webp', badge: true },
   { id: 'phonak', name: 'Phonak', logo: 'phonak.svg' },
   { id: 'signia', name: 'Signia', logo: 'signia.svg' },
   { id: 'widex', name: 'Widex', logo: 'widex.svg' },
@@ -12,8 +12,8 @@ export const BRANDS = [
 ];
 
 export const PRODUCTS = [
-  { brand: 'Signia', name: 'Signia Pure Charge&Go IX', img: 'signia-pure-charge-go-ix', tags: ['Rechargeable', 'Bluetooth'],
-    desc: 'Receiver-in-canal aid from Signia’s IX platform, built to follow speech in group conversations. Comes with a charging case.' },
+  { brand: 'Signia', name: 'Signia Pure Charge&Go Max', img: 'signia-pure-charge-go-max', tags: ['Rechargeable', 'AI noise control'],
+    desc: 'Signia’s newest receiver-in-canal aid. It follows several speakers in a group and softens background noise around you.' },
   { brand: 'Phonak', name: 'Phonak Audéo Infinio', img: 'phonak-audeo-infinio', tags: ['Rechargeable', 'Bluetooth'],
     desc: 'Phonak receiver-in-canal aid that pairs with most Bluetooth phones for hands-free calls and streamed audio.' },
   { brand: 'Widex', name: 'Widex Allure', img: 'widex-allure', tags: ['Rechargeable', 'Many colours'],
@@ -22,8 +22,8 @@ export const PRODUCTS = [
     desc: 'Small ReSound receiver-in-canal aid that uses on-board AI to pull speech out of background noise.' },
   { brand: 'Oticon', name: 'Oticon Intent', img: 'oticon-intent', tags: ['Motion sensors', 'Rechargeable'],
     desc: 'Oticon aid with built-in sensors that read how you move and adjust the sound to the conversation you are in.' },
-  { brand: 'Bernafon', name: 'Bernafon Encanta', img: 'bernafon-encanta', tags: ['RIC, BTE & custom', 'Bluetooth'],
-    desc: 'Bernafon family available as behind-the-ear, receiver-in-canal and small custom in-ear models.' },
+  { brand: 'Bernafon', name: 'Bernafon Revita', img: 'bernafon-revita', tags: ['AI speech finder', 'Hands-free calls'],
+    desc: 'Bernafon aid with two AI networks: one finds the person speaking, the other lowers noise. Works with iPhone and Android.' },
 ];
 
 const TECH = [
@@ -51,7 +51,7 @@ const techArt = (code, art) => {
 export const brandsSection = ({ esc, wa, R = '{R}' }) => `
 <section class="sec sec--white" id="brands"><div class="wrap">
   <div class="sec-head center rv"><span class="eyebrow">Hearing aid brands</span><h2>Choose from the world’s <em class="mark">leading hearing aid brands</em></h2><p class="lead">The latest digital hearing aids from established global manufacturers, fitted and fine-tuned by ${esc('Pankaj Choudhary')} at the clinic in Narnaul. Tap a brand to ask about its models and prices on WhatsApp.</p></div>
-  <div class="brand-grid">${BRANDS.map(b => `<a class="brand-card rv" href="${wa(`Hello, I would like to know about ${b.name} hearing aids and their prices.`)}" target="_blank" rel="noopener" data-ev="brand_${b.id}"><span class="brand-logo"><img src="${R}assets/img/brands/${b.logo}" alt="${esc(b.name)} logo" width="160" height="60" loading="lazy"></span><b>${esc(b.name)}</b><small>Ask price on WhatsApp</small></a>`).join('')}</div>
+  <div class="brand-grid">${BRANDS.map(b => `<a class="brand-card rv" href="${wa(`Hello, I would like to know about ${b.name} hearing aids and their prices.`)}" target="_blank" rel="noopener" data-ev="brand_${b.id}"><span class="brand-logo${b.badge ? ' brand-logo--badge' : ''}"><img src="${R}assets/img/brands/${b.logo}" alt="${esc(b.name)} logo" width="${b.badge ? 120 : 160}" height="${b.badge ? 120 : 60}" loading="lazy"></span><b>${esc(b.name)}</b><small>Ask price on WhatsApp</small></a>`).join('')}</div>
   <p class="fine center">Brand names and logos belong to their respective owners. Models available can change; ask the clinic for current options.</p>
 </div></section>`;
 
@@ -91,7 +91,6 @@ export const credentialCard = ({ esc, site, R = '{R}' }) => `
     <dl>
       <div><dt>RCI CRR No.</dt><dd>${esc(site.rci)}</dd></div>
       <div><dt>Qualification</dt><dd>${esc(site.qualificationFull)}</dd></div>
-      <div><dt>Registration valid up to</dt><dd>${esc(site.rciValidLabel)}</dd></div>
     </dl>
     <p>The RCI keeps the Central Rehabilitation Register of qualified professionals in hearing, speech and rehabilitation. You can ask to see the original certificate at the clinic.</p>
   </div>

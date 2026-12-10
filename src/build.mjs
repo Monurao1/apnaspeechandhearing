@@ -13,6 +13,7 @@ const VER = Date.now().toString(36);
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const strip = (s = '') => String(s).replace(/<[^>]+>/g, '');
 const tel = `tel:${site.phoneIntl}`;
+const tel2 = `tel:${site.phone2Intl}`;
 const wa = (msg = 'Hello, I want to book a hearing test at Apna Speech & Hearing Clinic, Narnaul.') => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(msg)}`;
 const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapsQuery)}`;
 const mapsEmbed = `https://www.google.com/maps?q=${encodeURIComponent(site.mapsQuery)}&output=embed`;
@@ -55,6 +56,7 @@ const clinicSchema = () => ({
   image: [`${site.domain}/assets/img/pankaj-choudhary.jpg`, `${site.domain}/assets/img/og-image.png`],
   description: 'Audiologist-led hearing aid clinic in Narnaul offering hearing tests, digital hearing aids, speech therapy, tinnitus management and hearing aid repair for patients within 100 km.',
   telephone: site.phoneIntl,
+  contactPoint: [site.phoneIntl, site.phone2Intl].map(telephone => ({ '@type': 'ContactPoint', telephone, contactType: 'customer service', areaServed: 'IN', availableLanguage: ['Hindi', 'English'] })),
   ...(site.email ? { email: site.email } : {}),
   priceRange: '₹₹',
   currenciesAccepted: 'INR',
@@ -89,7 +91,7 @@ const header = (cur) => `
 <a class="skip" href="#main">Skip to content</a>
 <div class="strip"><div class="wrap">
   <span><span class="dot"></span><span class="hide-s">Open ${esc(site.hours.label)} · </span>Singhana Road, Narnaul</span>
-  <a href="${tel}" aria-label="Call ${esc(site.phoneDisplay)}">${esc(site.phoneDisplay)}</a>
+  <span class="strip-tel"><a href="${tel}" aria-label="Call ${esc(site.phoneDisplay)}">${esc(site.phoneDisplay)}</a><a class="hide-s" href="${tel2}" aria-label="Call ${esc(site.phone2Display)}">${esc(site.phone2Display)}</a></span>
 </div></div>
 <header class="hdr"><div class="wrap">
   <a class="logo" href="{R}" aria-label="${esc(site.name)} — Home">${LOGO}</a>
@@ -126,7 +128,7 @@ const footer = () => `
     </ul></div>
     <div><h3>Visit Us</h3>
       <address style="font-style:normal">${esc(site.address.line1)},<br>${esc(site.address.line2)},<br>${esc(site.address.city)}, ${esc(site.address.state)} ${esc(site.address.pin)}</address>
-      <p style="margin-top:12px"><a href="${tel}"><strong>${esc(site.phoneDisplay)}</strong></a><br>${esc(site.hours.label)}<br>${esc(site.hours.sunday)}</p>
+      <p style="margin-top:12px"><a href="${tel}"><strong>${esc(site.phoneDisplay)}</strong></a><br><a href="${tel2}"><strong>${esc(site.phone2Display)}</strong></a><br>${esc(site.hours.label)}<br>${esc(site.hours.sunday)}</p>
       <a href="${mapsLink}" target="_blank" rel="noopener">Get directions →</a>
     </div>
   </div>
@@ -236,6 +238,7 @@ const bookSection = (city = '') => `
       <p>Fill the form, then confirm it on WhatsApp in one tap so the clinic sees it right away. Or simply call.</p>
       <ul class="contact-list">
         <li><span class="ic">${I.phone}</span><span><b>Call / WhatsApp</b><a href="${tel}">${esc(site.phoneDisplay)}</a></span></li>
+        <li><span class="ic">${I.phone}</span><span><b>Second number (calls)</b><a href="${tel2}">${esc(site.phone2Display)}</a></span></li>
         <li><span class="ic">${I.pin}</span><span><b>Clinic address</b>${esc(fullAddr)}</span></li>
         <li><span class="ic">${I.clock}</span><span><b>Timings</b>${esc(site.hours.label)}<br>${esc(site.hours.sunday)}</span></li>
       </ul>
@@ -331,17 +334,7 @@ const homeBody = `
       <li>${I.pin}Serving 100 km around Narnaul</li>
     </ul>
   </div>
-  <div class="hero-visual rv" aria-hidden="true">
-    <div class="rings"><span></span><span></span><span></span><span></span></div>
-    <div class="hero-core">
-      <svg class="hero-aid" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="ha" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6e6f7"/></linearGradient></defs><path d="M92 38c30 0 46 24 46 52v30c0 12-9 20-20 20h-8" fill="none" stroke="#8cc63f" stroke-width="5" stroke-linecap="round"/><rect x="58" y="44" width="52" height="108" rx="26" fill="url(#ha)"/><rect x="72" y="62" width="24" height="7" rx="3.5" fill="#0b5cad"/><circle cx="84" cy="132" r="5" fill="#0b5cad" opacity=".5"/><path d="M110 140c-2 28 12 40 34 40" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><ellipse cx="152" cy="180" rx="15" ry="11" fill="#fff" opacity=".9"/></svg>
-      <div class="eq">${'<i></i>'.repeat(9)}</div>
-    </div>
-    <div class="float float--a"><span class="ic">${I.test}</span><span><b>Same-day report</b>Audiogram explained</span></div>
-    <a class="float float--c" href="#hearing-check" tabindex="-1"><span class="ic">${I.ear}</span><span><b>2-min hearing check</b>Try it online →</span></a>
-    <a class="float float--d" href="#audiologist" tabindex="-1"><img src="{R}assets/img/pankaj-choudhary-avatar.webp" alt="" width="44" height="44"><span><b>Pankaj Choudhary</b>Your audiologist</span></a>
-    <div class="float float--b"><span class="ic">${I.heart}</span><span><b>Follow-up support</b>Fine-tuning after fitting</span></div>
-  </div>
+  <div class="hero-photo"><img src="{R}assets/img/hero-consultation-1100.webp" srcset="{R}assets/img/hero-consultation-640.webp 640w, {R}assets/img/hero-consultation-1100.webp 1100w" sizes="(max-width:900px) 92vw, 560px" alt="Hearing care specialist showing a small behind-the-ear hearing aid to a smiling elderly woman" width="1100" height="960" fetchpriority="high" decoding="async"></div>
 </div></section>
 
 <div class="marquee" aria-label="Towns we serve"><div class="marquee-track">${[...cities, ...cities].map(c => `<a href="{R}${cityUrl(c)}">${esc(c.name)}</a>`).join('')}</div></div>
@@ -481,7 +474,7 @@ const asideCard = (extra = '') => `
 <div class="info-card" data-bp>
   <div class="who"><img src="{R}assets/img/pankaj-choudhary-avatar.webp" alt="Audiologist Pankaj Choudhary" width="56" height="56" loading="lazy"><div><b>${esc(site.owner)}</b><span>Audiologist · tests you personally</span></div></div>
   <h2>Book an appointment</h2>
-  <dl><dt>Audiologist</dt><dd>${esc(site.owner)}</dd><dt>Phone</dt><dd><a href="${tel}">${esc(site.phoneDisplay)}</a></dd><dt>Clinic</dt><dd>Singhana Road, Narnaul</dd>${extra}</dl>
+  <dl><dt>Audiologist</dt><dd>${esc(site.owner)}</dd><dt>Phone</dt><dd><a href="${tel}">${esc(site.phoneDisplay)}</a><br><a href="${tel2}">${esc(site.phone2Display)}</a></dd><dt>Clinic</dt><dd>Singhana Road, Narnaul</dd>${extra}</dl>
   <a class="btn btn--cta" href="{R}contact/#book">${I.cal}Book Now</a>
   <a class="btn btn--wa" href="${wa()}" target="_blank" rel="noopener">${I.wa}WhatsApp</a>
 </div>`;
@@ -740,6 +733,7 @@ fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# ${site.name}
 > Audiologist-led hearing aid clinic in Narnaul, Haryana, India, run by Audiologist ${site.owner}. Hearing tests (audiometry), digital/rechargeable/invisible hearing aids, speech therapy, tinnitus management, child hearing tests and hearing aid repair. Serves patients within about 100 km of Narnaul in Haryana and Rajasthan.
 
 - Phone / WhatsApp: ${site.phoneDisplay}
+- Second phone: ${site.phone2Display}
 - Address: ${fullAddr}
 - Hours: ${site.hours.label}; ${site.hours.sunday}
 
