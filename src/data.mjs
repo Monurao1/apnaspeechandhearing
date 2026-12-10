@@ -11,12 +11,10 @@ export const site = {
   qualification: 'DHLS',
   qualificationFull: 'Diploma in Hearing, Language & Speech (DHLS), 2021',
   rci: 'B100681',
-  phone: '9145907500',
-  phoneDisplay: '+91 91459 07500',
-  phoneIntl: '+919145907500',
-  phone2Display: '+91 99963 39145',
-  phone2Intl: '+919996339145',
-  whatsapp: '919145907500',
+  phone: '9996339145',
+  phoneDisplay: '+91 99963 39145',
+  phoneIntl: '+919996339145',
+  whatsapp: '919996339145',
   email: '', // TODO: add clinic email if any
   address: {
     line1: 'Opposite Krishna Dental Hospital, Gali No. 5, Keshav Nagar',
@@ -148,7 +146,7 @@ export const services = [
   { slug: 'hearing-test', name: 'Hearing Test (Audiometry)', short: 'Hearing Test', hi: 'कान की जाँच',
     icon: 'test', desc: 'Pure tone audiometry, speech audiometry and impedance (tympanometry) to find the exact type and degree of hearing loss.',
     title: 'Hearing Test in Narnaul | Audiometry by Audiologist — Apna Speech & Hearing',
-    meta: 'Get a complete hearing test (PTA, speech audiometry, tympanometry) in Narnaul by Audiologist Pankaj Choudhary. Same-day report. Call 91459 07500 to book.',
+    meta: 'Get a complete hearing test (PTA, speech audiometry, tympanometry) in Narnaul by Audiologist Pankaj Choudhary. Same-day report. Call 99963 39145 to book.',
     h1: 'Hearing Test in Narnaul by a Qualified Audiologist',
     intro: 'A hearing test is the first and most important step. Before anyone recommends a hearing aid, you deserve to know exactly what kind of hearing loss you have, how much, and in which frequencies. At Apna Speech & Hearing Clinic, Audiologist Pankaj Choudhary performs every test personally in a quiet test room and explains the result in simple Hindi or English.',
     sections: [
@@ -157,14 +155,14 @@ export const services = [
       ['How long does it take?', ['A full adult test takes about 30–45 minutes, including explanation. You get your audiogram the same day, and if a hearing aid is advised you can try one immediately.']],
     ],
     faqs: [
-      ['How much does a hearing test cost in Narnaul?', 'Please call or WhatsApp 91459 07500 for the current test fee. We tell you the price before the test begins — there are no hidden charges.'],
+      ['How much does a hearing test cost in Narnaul?', 'Please call or WhatsApp 99963 39145 for the current test fee. We tell you the price before the test begins — there are no hidden charges.'],
       ['Is a hearing test painful?', 'No. A hearing test is completely painless. You simply listen to sounds through headphones and respond.'],
       ['Do I need a doctor\'s referral?', 'No referral is needed. You can book directly with the audiologist. If we find a medical problem such as infection, we refer you to an ENT doctor.'],
     ] },
   { slug: 'hearing-aids', name: 'Hearing Aids', short: 'Hearing Aids', hi: 'कान की मशीन',
     icon: 'aid', desc: 'Digital, rechargeable, Bluetooth and invisible hearing aids from leading global brands, fitted and programmed for your audiogram.',
     title: 'Hearing Aids in Narnaul | Digital, Rechargeable & Invisible — Apna Speech & Hearing',
-    meta: 'Buy the right hearing aid in Narnaul after a proper test. Digital, rechargeable & invisible models. Trial before you buy. Call 91459 07500.',
+    meta: 'Buy the right hearing aid in Narnaul after a proper test. Digital, rechargeable & invisible models. Trial before you buy. Call 99963 39145.',
     h1: 'Hearing Aids in Narnaul — Fitted by an Audiologist, Not a Salesman',
     intro: 'A hearing aid is only as good as the person who programs it. We first test your hearing, then shortlist two or three suitable models within your budget, and let you try them in real situations before you decide. Every hearing aid is programmed to your audiogram and fine-tuned over follow-up visits.',
     sections: [
@@ -173,14 +171,14 @@ export const services = [
       ['What happens after you buy', ['Free follow-up visits for fine-tuning during the adjustment period.', 'Cleaning, servicing and battery/charger support.', 'Help with warranty and insurance or ex-servicemen documentation.', 'Remote support over WhatsApp video for patients who live far away.']],
     ],
     faqs: [
-      ['What is the price of a hearing aid in Narnaul?', 'Hearing aid prices depend on technology level, style and brand. Basic digital models are affordable, while premium rechargeable and Bluetooth models cost more. After your test we show you options in different budgets — call 91459 07500 for a price estimate.'],
+      ['What is the price of a hearing aid in Narnaul?', 'Hearing aid prices depend on technology level, style and brand. Basic digital models are affordable, while premium rechargeable and Bluetooth models cost more. After your test we show you options in different budgets — call 99963 39145 for a price estimate.'],
       ['Can I try a hearing aid before buying?', 'Yes. We encourage a trial so you can hear the difference in your own home and surroundings before you decide.'],
       ['Do I need two hearing aids?', 'If both ears have hearing loss, two hearing aids usually give better speech understanding in noise and better sense of direction. The audiologist will advise based on your audiogram.'],
     ] },
   { slug: 'speech-therapy', name: 'Speech Therapy', short: 'Speech Therapy', hi: 'बोलने की थेरेपी',
     icon: 'speech', desc: 'Therapy for delayed speech, stammering, articulation problems and speech after hearing loss, for children and adults.',
     title: 'Speech Therapy in Narnaul | Delayed Speech & Stammering — Apna Speech & Hearing',
-    meta: 'Speech therapy in Narnaul for children with delayed speech, stammering, autism-related communication issues and adults after stroke. Book a session: 91459 07500.',
+    meta: 'Speech therapy in Narnaul for children with delayed speech, stammering, autism-related communication issues and adults after stroke. Book a session: 99963 39145.',
     h1: 'Speech Therapy in Narnaul for Children and Adults',
     intro: 'If your child is not speaking as expected for their age, or an adult in the family has difficulty speaking after a stroke, early therapy makes a big difference. We first check hearing (many speech delays are caused by undetected hearing loss) and then build a step-by-step therapy plan with home practice for the family.',
     sections: [
@@ -194,7 +192,7 @@ export const services = [
   { slug: 'tinnitus-treatment', name: 'Tinnitus Management', short: 'Tinnitus', hi: 'कान में सीटी / आवाज़',
     icon: 'tinnitus', desc: 'Relief for ringing, buzzing or whistling in the ears through assessment, counselling, sound therapy and tinnitus-masking hearing aids.',
     title: 'Tinnitus Treatment in Narnaul | Ringing in Ears — Apna Speech & Hearing',
-    meta: 'Ringing, buzzing or whistling in your ears? Get tinnitus assessment, counselling and sound therapy in Narnaul. Call Audiologist Pankaj Choudhary: 91459 07500.',
+    meta: 'Ringing, buzzing or whistling in your ears? Get tinnitus assessment, counselling and sound therapy in Narnaul. Call Audiologist Pankaj Choudhary: 99963 39145.',
     h1: 'Tinnitus (Ringing in the Ears) Management in Narnaul',
     intro: 'Tinnitus — a ringing, buzzing, hissing or whistling sound that others cannot hear — is very common and often linked to hearing loss. While there is no magic pill, tinnitus can be managed so that it stops controlling your sleep and peace of mind.',
     sections: [
@@ -207,7 +205,7 @@ export const services = [
   { slug: 'child-hearing-test', name: 'Child Hearing Test (Pediatric)', short: 'Child Hearing', hi: 'बच्चों के कान की जाँच',
     icon: 'child', desc: 'Newborn and child hearing screening, play audiometry and early intervention so your child does not miss the speech-learning years.',
     title: 'Child & Newborn Hearing Test in Narnaul | Pediatric Audiology',
-    meta: 'Child and newborn hearing screening in Narnaul. Play audiometry, impedance and early guidance for speech delay. Book with Audiologist Pankaj Choudhary: 91459 07500.',
+    meta: 'Child and newborn hearing screening in Narnaul. Play audiometry, impedance and early guidance for speech delay. Book with Audiologist Pankaj Choudhary: 99963 39145.',
     h1: 'Child and Newborn Hearing Test in Narnaul',
     intro: 'The first three years are the most important for speech and language. A child who cannot hear well cannot learn to speak well. We make hearing tests child-friendly with play-based methods so even young children cooperate happily.',
     sections: [
@@ -221,7 +219,7 @@ export const services = [
   { slug: 'hearing-aid-repair', name: 'Hearing Aid Repair & Service', short: 'Repair & Service', hi: 'मशीन रिपेयर',
     icon: 'repair', desc: 'Cleaning, re-programming, tube and dome change, and repair for hearing aids of all major brands — even if bought elsewhere.',
     title: 'Hearing Aid Repair & Service in Narnaul | All Brands',
-    meta: 'Hearing aid not working, whistling or weak? Get cleaning, re-programming and repair for all major brands in Narnaul. Call 91459 07500.',
+    meta: 'Hearing aid not working, whistling or weak? Get cleaning, re-programming and repair for all major brands in Narnaul. Call 99963 39145.',
     h1: 'Hearing Aid Repair, Cleaning and Re-programming in Narnaul',
     intro: 'Is your hearing aid dead, weak, whistling or uncomfortable? Many problems are fixed in minutes with proper cleaning, a new tube or dome, or re-programming. We service hearing aids of all major brands, including ones bought elsewhere.',
     sections: [
@@ -239,6 +237,6 @@ export const faqsHome = [
   ['Can I try a hearing aid before buying it?', 'Yes. After your hearing test we let you try suitable hearing aids so you can hear the difference before making a decision.'],
   ['Do you serve patients outside Narnaul?', 'Yes. Patients come to us from Mahendragarh, Rewari, Charkhi Dadri, Bhiwani, Kotputli, Behror, Singhana, Jhunjhunu and other towns within about 100 km. We plan single-visit appointments for patients travelling from far.'],
   ['Which hearing aid brands do you have?', 'We work with leading international brands such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron, and recommend based on your hearing test and budget.'],
-  ['Kaan ki machine aur kaan ki jaanch Narnaul mein kahan hoti hai?', 'Apna Speech & Hearing Clinic, Singhana Road, Narnaul (Krishna Dental Hospital ke saamne) par Audiologist Pankaj Choudhary kaan ki jaanch karte hain aur aapki report ke hisaab se kaan ki machine ka trial dete hain. Call ya WhatsApp: 91459 07500.'],
-  ['How do I book an appointment?', 'Call 91459 07500, send a WhatsApp message, or fill the booking form on this website. We will confirm a time that suits you.'],
+  ['Kaan ki machine aur kaan ki jaanch Narnaul mein kahan hoti hai?', 'Apna Speech & Hearing Clinic, Singhana Road, Narnaul (Krishna Dental Hospital ke saamne) par Audiologist Pankaj Choudhary kaan ki jaanch karte hain aur aapki report ke hisaab se kaan ki machine ka trial dete hain. Call ya WhatsApp: 99963 39145.'],
+  ['How do I book an appointment?', 'Call 99963 39145, send a WhatsApp message, or fill the booking form on this website. We will confirm a time that suits you.'],
 ];

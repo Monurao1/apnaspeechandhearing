@@ -3,7 +3,7 @@
   'use strict';
   var d = document, root = d.documentElement;
   root.classList.remove('no-js');
-  var WA = root.getAttribute('data-wa') || '919145907500';
+  var WA = root.getAttribute('data-wa') || '919996339145';
 
   /* Header shadow on scroll */
   var hdr = d.querySelector('.hdr');

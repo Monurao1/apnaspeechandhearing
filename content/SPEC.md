@@ -5,7 +5,7 @@ Every page is scored by `node src/audit.mjs` and must reach **100/100**. The sit
 ## Clinic facts you may use (the ONLY clinic facts allowed)
 - Name: Apna Speech & Hearing Clinic, Narnaul. Audiologist: **Pankaj Choudhary**.
 - Address: Opposite Krishna Dental Hospital, Gali No. 5, Keshav Nagar, Singhana Road, Canal Colony, Narnaul, Haryana 123001.
-- Phone/WhatsApp: 91459 07500 (write it as "91459 07500").
+- Phone/WhatsApp: 99963 39145 (write it as "99963 39145").
 - Services: hearing test (PTA, speech audiometry, impedance/tympanometry), hearing aids (BTE, RIC, ITE/ITC, CIC/IIC, rechargeable, Bluetooth), speech therapy, tinnitus management, child hearing test, hearing aid repair/service (all major brands).
 - Approach: the audiologist tests personally; results explained in Hindi or English; hearing aid trial before buying; options across budgets; follow-up fine-tuning; WhatsApp support between visits; patients travelling from far get test + counselling + trial planned in one visit (call ahead). Medical problems (infection, sudden loss) are referred to an ENT doctor.
 - Brands: "leading international brands such as Signia, Phonak, Oticon, ReSound, Widex, Starkey and Unitron" (availability varies).
@@ -29,7 +29,7 @@ Other writers are working on sibling pages at the same time. Your page must shar
 {
   "slug": "mahendragarh",
   "title": "45–58 chars. Must contain the town name + 'Hearing Aid'. Example: 'Hearing Aid Clinic near Mahendragarh | Hearing Test'",
-  "description": "120–158 chars. Town name, the distance to Narnaul, 1 benefit, and '91459 07500'.",
+  "description": "120–158 chars. Town name, the distance to Narnaul, 1 benefit, and '99963 39145'.",
   "h1": "Must contain the town name and 'Hearing'. Be honest: the clinic is in Narnaul, so say 'for <Town>' or 'near <Town>', not 'in <Town>'.",
   "answer": "40–65 words. A direct answer to: where can people from <Town> get a hearing test / hearing aid? Include km, travel time, audiologist name and the clinic location.",
   "hindiLine": "One natural Hindi line in Devanagari using words people search for (कान की मशीन, कान की जाँच, सुनने की मशीन).",

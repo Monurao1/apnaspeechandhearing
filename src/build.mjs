@@ -13,7 +13,6 @@ const VER = Date.now().toString(36);
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const strip = (s = '') => String(s).replace(/<[^>]+>/g, '');
 const tel = `tel:${site.phoneIntl}`;
-const tel2 = `tel:${site.phone2Intl}`;
 const wa = (msg = 'Hello, I want to book a hearing test at Apna Speech & Hearing Clinic, Narnaul.') => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(msg)}`;
 const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapsQuery)}`;
 const mapsEmbed = `https://www.google.com/maps?q=${encodeURIComponent(site.mapsQuery)}&output=embed`;
@@ -56,7 +55,6 @@ const clinicSchema = () => ({
   image: [`${site.domain}/assets/img/pankaj-choudhary.jpg`, `${site.domain}/assets/img/og-image.png`],
   description: 'Audiologist-led hearing aid clinic in Narnaul offering hearing tests, digital hearing aids, speech therapy, tinnitus management and hearing aid repair for patients within 100 km.',
   telephone: site.phoneIntl,
-  contactPoint: [site.phoneIntl, site.phone2Intl].map(telephone => ({ '@type': 'ContactPoint', telephone, contactType: 'customer service', areaServed: 'IN', availableLanguage: ['Hindi', 'English'] })),
   ...(site.email ? { email: site.email } : {}),
   priceRange: '₹₹',
   currenciesAccepted: 'INR',
@@ -91,7 +89,7 @@ const header = (cur) => `
 <a class="skip" href="#main">Skip to content</a>
 <div class="strip"><div class="wrap">
   <span><span class="dot"></span><span class="hide-s">Open ${esc(site.hours.label)} · </span>Singhana Road, Narnaul</span>
-  <span class="strip-tel"><a href="${tel}" aria-label="Call ${esc(site.phoneDisplay)}">${esc(site.phoneDisplay)}</a><a class="hide-s" href="${tel2}" aria-label="Call ${esc(site.phone2Display)}">${esc(site.phone2Display)}</a></span>
+  <span class="strip-tel"><a href="${tel}" aria-label="Call ${esc(site.phoneDisplay)}">${esc(site.phoneDisplay)}</a></span>
 </div></div>
 <header class="hdr"><div class="wrap">
   <a class="logo" href="{R}" aria-label="${esc(site.name)} — Home">${LOGO}</a>
@@ -128,7 +126,7 @@ const footer = () => `
     </ul></div>
     <div><h3>Visit Us</h3>
       <address style="font-style:normal">${esc(site.address.line1)},<br>${esc(site.address.line2)},<br>${esc(site.address.city)}, ${esc(site.address.state)} ${esc(site.address.pin)}</address>
-      <p style="margin-top:12px"><a href="${tel}"><strong>${esc(site.phoneDisplay)}</strong></a><br><a href="${tel2}"><strong>${esc(site.phone2Display)}</strong></a><br>${esc(site.hours.label)}<br>${esc(site.hours.sunday)}</p>
+      <p style="margin-top:12px"><a href="${tel}"><strong>${esc(site.phoneDisplay)}</strong></a><br>${esc(site.hours.label)}<br>${esc(site.hours.sunday)}</p>
       <a href="${mapsLink}" target="_blank" rel="noopener">Get directions →</a>
     </div>
   </div>
@@ -238,7 +236,6 @@ const bookSection = (city = '') => `
       <p>Fill the form, then confirm it on WhatsApp in one tap so the clinic sees it right away. Or simply call.</p>
       <ul class="contact-list">
         <li><span class="ic">${I.phone}</span><span><b>Call / WhatsApp</b><a href="${tel}">${esc(site.phoneDisplay)}</a></span></li>
-        <li><span class="ic">${I.phone}</span><span><b>Second number (calls)</b><a href="${tel2}">${esc(site.phone2Display)}</a></span></li>
         <li><span class="ic">${I.pin}</span><span><b>Clinic address</b>${esc(fullAddr)}</span></li>
         <li><span class="ic">${I.clock}</span><span><b>Timings</b>${esc(site.hours.label)}<br>${esc(site.hours.sunday)}</span></li>
       </ul>
@@ -461,7 +458,7 @@ ${band()}
 layout({
   file: 'index.html',
   title: 'Hearing Aid Clinic in Narnaul | Audiologist Pankaj Choudhary',
-  desc: 'Audiologist-led hearing aid clinic in Narnaul. Hearing test, digital hearing aids, speech therapy & tinnitus care by Pankaj Choudhary. Call 91459 07500.',
+  desc: 'Audiologist-led hearing aid clinic in Narnaul. Hearing test, digital hearing aids, speech therapy & tinnitus care by Pankaj Choudhary. Call 99963 39145.',
   keywords: 'hearing aid clinic Narnaul, hearing aid Narnaul, audiologist Narnaul, hearing test Narnaul, kaan ki machine Narnaul, speech therapy Narnaul',
   body: homeBody,
   schema: [faqSchema(faqsHome)],
@@ -474,7 +471,7 @@ const asideCard = (extra = '') => `
 <div class="info-card" data-bp>
   <div class="who"><img src="{R}assets/img/pankaj-choudhary-avatar.webp" alt="Audiologist Pankaj Choudhary" width="56" height="56" loading="lazy"><div><b>${esc(site.owner)}</b><span>Audiologist · tests you personally</span></div></div>
   <h2>Book an appointment</h2>
-  <dl><dt>Audiologist</dt><dd>${esc(site.owner)}</dd><dt>Phone</dt><dd><a href="${tel}">${esc(site.phoneDisplay)}</a><br><a href="${tel2}">${esc(site.phone2Display)}</a></dd><dt>Clinic</dt><dd>Singhana Road, Narnaul</dd>${extra}</dl>
+  <dl><dt>Audiologist</dt><dd>${esc(site.owner)}</dd><dt>Phone</dt><dd><a href="${tel}">${esc(site.phoneDisplay)}</a></dd><dt>Clinic</dt><dd>Singhana Road, Narnaul</dd>${extra}</dl>
   <a class="btn btn--cta" href="{R}contact/#book">${I.cal}Book Now</a>
   <a class="btn btn--wa" href="${wa()}" target="_blank" rel="noopener">${I.wa}WhatsApp</a>
 </div>`;
@@ -544,7 +541,7 @@ ${bookSection()}`;
 //  CITY PAGES
 // ============================================================
 const fromLegacyCity = c => ({
-  title: `Hearing Aid Clinic near ${c.name} | Hearing Test`, description: `Hearing aid clinic near ${c.name} (~${c.km} km). Hearing test, hearing aids & speech therapy by Audiologist Pankaj Choudhary, Narnaul. Call 91459 07500.`,
+  title: `Hearing Aid Clinic near ${c.name} | Hearing Test`, description: `Hearing aid clinic near ${c.name} (~${c.km} km). Hearing test, hearing aids & speech therapy by Audiologist Pankaj Choudhary, Narnaul. Call 99963 39145.`,
   h1: `Hearing Aids & Hearing Test for ${c.name}`, answer: c.blurb, hindiLine: `${c.hi} के लिए कान की जाँच और कान की मशीन`, intro: [c.blurb], sections: [],
   travel: { km: c.km, minutes: c.min, byRoad: c.route }, localAreas: c.areas, faqs: [], related: c.nearby.map(n => bySlug[n] && bySlug[n].slug).filter(Boolean),
 });
@@ -733,7 +730,6 @@ fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# ${site.name}
 > Audiologist-led hearing aid clinic in Narnaul, Haryana, India, run by Audiologist ${site.owner}. Hearing tests (audiometry), digital/rechargeable/invisible hearing aids, speech therapy, tinnitus management, child hearing tests and hearing aid repair. Serves patients within about 100 km of Narnaul in Haryana and Rajasthan.
 
 - Phone / WhatsApp: ${site.phoneDisplay}
-- Second phone: ${site.phone2Display}
 - Address: ${fullAddr}
 - Hours: ${site.hours.label}; ${site.hours.sunday}
 
